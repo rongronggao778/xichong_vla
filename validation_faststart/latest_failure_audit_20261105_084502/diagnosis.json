@@ -1,0 +1,69 @@
+{
+  "runs": [
+    {
+      "run": "20261105_082930_103471",
+      "client_log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261105_082930_103471/client.json",
+      "prediction_count": 10,
+      "submitted_predictions": 0,
+      "limits_ms": [
+        750.0
+      ],
+      "inference_ms": {
+        "min": 99.503,
+        "max": 107.326,
+        "mean": 103.719
+      },
+      "receive_images_ms": {
+        "min": 722.941,
+        "max": 5086.842,
+        "mean": 1997.023
+      },
+      "observation_age_ms": {
+        "min": 1059.842,
+        "max": 5369.962,
+        "mean": 2444.572
+      },
+      "robot_error": "RuntimeError: client/inference idle timeout",
+      "motion_calls_attempted": 0,
+      "gripper_commands": 0
+    },
+    {
+      "run": "20261105_083113_126766",
+      "client_log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261105_083113_126766/client.json",
+      "prediction_count": 9,
+      "submitted_predictions": 0,
+      "limits_ms": [
+        750.0
+      ],
+      "inference_ms": {
+        "min": 98.358,
+        "max": 107.17,
+        "mean": 104.193
+      },
+      "receive_images_ms": {
+        "min": 907.42,
+        "max": 4718.125,
+        "mean": 2329.86
+      },
+      "observation_age_ms": {
+        "min": 1179.005,
+        "max": 5084.51,
+        "mean": 2646.691
+      },
+      "robot_error": "RuntimeError: client/inference idle timeout",
+      "motion_calls_attempted": 0,
+      "gripper_commands": 0
+    }
+  ],
+  "controller_recovery": {
+    "source": "agi@10.20.17.77:/data/wxf/wxf0721/test/work_vla_model_1030_faststart.py",
+    "open_gripper_line": 232,
+    "open_gripper_command": "G2.GRIPPER({'right': -0.76})",
+    "subsequent": [
+      "PP_STANDBY",
+      "GO(0)"
+    ]
+  },
+  "code_modified": false,
+  "robot_commands_sent": 0
+}

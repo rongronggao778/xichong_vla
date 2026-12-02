@@ -1,0 +1,41 @@
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261201_200211_023589",
+  "errors": [],
+  "cleanup_errors": [],
+  "execution_scope": "placement_release_return",
+  "task_completed": false,
+  "task_completion_reason": "Full placement/release/return not completed.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "client_error": "RuntimeError: RuntimeError: state-camera timestamp skew 52.229 ms exceeds 50.000 ms",
+  "status": "FAILED_CONTINUOUS",
+  "motion_calls_attempted": 2,
+  "client_exit_code": 1,
+  "completed_windows": 2,
+  "robot_error": "RuntimeError: session interrupted or deadline reached",
+  "failure_phase": "READY",
+  "dagger_fenced": false,
+  "dagger_reason": null,
+  "dagger_events_path": "/tmp/agi1_dagger_events_552607.jsonl",
+  "remote_run": "/data/wxf/vla_runtime/dagger_agi1/bridges/groot_n17_xichong_agi1/runs/20261201_200212_11c2ebe6"
+}

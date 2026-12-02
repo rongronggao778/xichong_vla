@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-bb46519900d6467bba75a45b9015cf61",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 50.835,
+  "queue_and_dispatch_s": 0.088,
+  "prepare_s": 12.411,
+  "start_preflight_s": 0.007,
+  "model_warmup_s": 0.28,
+  "error": "AGI1 inference exited with code 2: RuntimeError: session interrupted or deadline reached",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/mqtt_tasks/wxf-bb46519900d6467bba75a45b9015cf61.log",
+  "inference_status": "FAILED_CONTINUOUS",
+  "inference_error": "RuntimeError: session interrupted or deadline reached",
+  "failure_phase": "READY",
+  "completed_windows": 14,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "faststart_20261104",
+  "preparation_timing_s": {
+    "observation_bridge": 3.5,
+    "executor_and_client": 8.823
+  }
+}

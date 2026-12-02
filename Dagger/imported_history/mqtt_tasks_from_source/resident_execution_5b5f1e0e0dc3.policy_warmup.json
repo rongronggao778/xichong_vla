@@ -1,0 +1,131 @@
+{
+  "status": "PASS_RECORDED_POLICY_WARMUP",
+  "scope": "loopback_policy_recorded_training_inputs_only",
+  "policy_host": "127.0.0.1",
+  "policy_port": 5567,
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "input": {
+    "kind": "recorded_training_episode",
+    "episode": "/home/minth/xichong_agi1_model_1030_local/recorded_inputs/episode_000000",
+    "frame_index": 0,
+    "images": {
+      "head_color": "/home/minth/xichong_agi1_model_1030_local/recorded_inputs/episode_000000/images/head_color_000000.jpg",
+      "hand_left": "/home/minth/xichong_agi1_model_1030_local/recorded_inputs/episode_000000/images/hand_left_000000.jpg",
+      "hand_right": "/home/minth/xichong_agi1_model_1030_local/recorded_inputs/episode_000000/images/hand_right_000000.jpg"
+    },
+    "source_pose_xyz_xyzw": [
+      0.5039880871772766,
+      -0.17087003588676453,
+      1.0435487031936646,
+      0.5534402170504217,
+      0.01664814923354956,
+      0.8325445113832207,
+      0.017216324925884943
+    ],
+    "right_gripper_radians": -0.005764516536146402,
+    "task_prompt": "右臂将已夹持的工件移动到 xichong 工位的目标放置位置，张开夹爪释放工件，再撤回到安全位置；左臂保持不动。",
+    "observation_shapes": {
+      "video": {
+        "head_color": [
+          1,
+          1,
+          480,
+          640,
+          3
+        ],
+        "hand_left": [
+          1,
+          1,
+          480,
+          640,
+          3
+        ],
+        "hand_right": [
+          1,
+          1,
+          480,
+          640,
+          3
+        ]
+      },
+      "state": {
+        "left_pose": [
+          1,
+          1,
+          7
+        ],
+        "left_gripper": [
+          1,
+          1,
+          1
+        ],
+        "right_pose": [
+          1,
+          1,
+          7
+        ],
+        "right_gripper": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "robot_connections_opened": 0,
+  "mqtt_connections_opened": 0,
+  "motor_commands_sent": 0,
+  "action_submissions": 0,
+  "calls": [
+    {
+      "index": 0,
+      "inference_ms": 114.4731449999199,
+      "decode_and_validation_ms": 0.2853649998542096,
+      "target_shape": [
+        16,
+        8
+      ],
+      "all_finite": true,
+      "maximum_quaternion_norm_error": 1.1102230246251565e-16
+    },
+    {
+      "index": 1,
+      "inference_ms": 98.78217000004952,
+      "decode_and_validation_ms": 0.2676079998309433,
+      "target_shape": [
+        16,
+        8
+      ],
+      "all_finite": true,
+      "maximum_quaternion_norm_error": 1.1102230246251565e-16
+    }
+  ],
+  "input_load_ms": 23.976061000212212,
+  "checkpoint_identity": {
+    "schema": 1,
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "checkpoint_fingerprint": "68061d0bded53e0484efccb3d564b9e6a8c0f5f18d609a793fa5f0115fa5746a"
+  },
+  "elapsed_ms": 245.25421900034416,
+  "task_id": "wxf-14a080da0e8b45c3b0d1b6e33f0d0214"
+}

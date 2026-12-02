@@ -1,0 +1,49 @@
+2026-10-21 AGI1 铣冲新模型独立版本
+
+远程主机：huang@10.20.15.78
+新建目录：/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/model_1017
+新模型：/home/huang/grr/g2_datasets/xichong_1017/checkpoint-5000
+
+原目录的推理、总控、Worker、测试脚本均未覆盖。原初始位姿与profile参数保持；新目录通过符号链接使用原初始位姿及profile。检查期间原config.json在09:06:26恢复为旧模型路径，因此新版本使用自己的config.json，不修改父目录配置。原目录206项初始文件记录复核：程序、测试、位姿及profile均无变化；仅原config及其runtime符号链接的目标内容与初次读取时不同，已在original_preservation.json列明。
+
+新版本程序：
+run_agi1_inference_h4x2.sh / .py：当前H4×2独立入口。
+run_agi1_inference.sh / .py、run_agi1_inference_h8x2.sh / .py：同步提供新版其他入口。
+run_agi1_mqtt_task.py：新MQTT任务入口副本。
+runtime/agibot/robot/run_agi2_inference.py：新总控副本。
+agi1_xichong_mqtt_worker.py、run_agi1_xichong_mqtt_worker.sh：新Worker副本。
+runtime/agibot/scripts/run_agi1_policy_server.py：新模型服务器，提供checkpoint身份接口。
+runtime/agibot/tools/g2_xichong_policy_contract.py：新模型输入输出适配。
+runtime/agibot/tools/g2_xichong_policy_identity.py：路径和文件指纹核验。
+runtime/agibot/tools/g2_xichong_checkpoint_runtime.py：离线backbone缓存解析。
+
+适配内容：
+right_ee输入由旧9维Rot6D改为XYZ+XYZW四元数7维。
+输出为XYZ+rotvec的6维逐帧增量，按p_next=p+dp、R_next=Exp(dr)*R从同一次观测位姿累积；夹爪仍为绝对弧度值。
+预测长度仍16，主Worker仍H4×2，训练频率仍10Hz。
+任务文本保留训练原文xichuog；归一化使用新checkpoint。
+复用常驻模型须同时通过模态及checkpoint身份检查；模型配置变化后要求重启。
+新旧Worker使用相同端口，新增MQTT连接前端口检查，避免干扰原Worker。
+仅在新目录生成两个小配置副本，将backbone模型名解析为本机HF缓存绝对路径；原模型权重和元数据不改动，权重不重复复制。
+
+验证结果：
+122项CPU回归全部通过（包括原测试副本及28项新测试）；原测试文件未修改。
+H4×2 --dry-run、Worker --check-only、总控 --dry-run通过。
+新程序Python语法编译、入口shell语法检查通过。
+独立15567端口成功加载新模型，用真实训练记录的双相机图像和位姿完成2次GPU推理。
+输出right_ee形状[1,16,6]、right_gripper形状[1,16,1]；解码目标[16,8]，均有限，四元数单位长度检查通过。
+两次推理耗时约501ms（首次）及75ms（第二次），仅为记录样本离线测试。
+3个新直接入口均验证可复用匹配模型，拒绝其他checkpoint。
+部署清单74个文件及10个符号链接核验一致。
+测试服务器已停止，未启动生产MQTT Worker，未连接机器人或执行器，未发送运动或夹爪动作。
+离线通过不代表实机放料、松爪、返回动作已经验证。
+
+启动新Worker（由现场需要时运行）：
+cd /home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/model_1017
+bash run_agi1_xichong_mqtt_worker.sh
+
+只读配置验证：
+bash /home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/model_1017/run_agi1_inference_h4x2.sh --dry-run
+
+原生产命令仍指向原程序。使用新版本时需从model_1017目录启动对应脚本，MQTT协议及主题不变。
+完整验证日志与JSON位于新目录validation/，本机亦保留validation副本。

@@ -1,0 +1,23 @@
+{
+  "robot_ssh": "agi@10.20.17.77",
+  "robot_id": "G2A0104C300331",
+  "checkpoint": {
+    "model_path": "/home/huang/grr/g2_datasets/xichong_1017/checkpoint-5000",
+    "use_relative_action": true,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "xyz_quaternion_xyzw",
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0
+  },
+  "max_actions": 4,
+  "interpolation_substeps_per_model_action": 2,
+  "horizon_profile": "H4_x2",
+  "task": "model placement -> release -> return",
+  "execution_enabled": true,
+  "station_reference_status": "verified_current_station",
+  "deployment": "/home/agi/vla_ct/bridges/groot_n17_xichong_agi1",
+  "release": "8ded3c3a22bef0c0",
+  "dependency_files": 25,
+  "validation": "PASS_LOCAL_ONLY",
+  "motor_commands_sent": 0
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-c4dec988f01c4335aa0ed92a814b37e0",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 54.397,
+  "queue_and_dispatch_s": 0.212,
+  "prepare_s": 15.338,
+  "start_preflight_s": 0.153,
+  "model_warmup_s": 0.25,
+  "error": "AGI1 inference exited with code 2: RuntimeError: client/inference idle timeout",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/mqtt_tasks/wxf-c4dec988f01c4335aa0ed92a814b37e0.log",
+  "inference_status": "FAILED_CONTINUOUS",
+  "inference_error": "RuntimeError: client/inference idle timeout",
+  "failure_phase": "READY",
+  "completed_windows": 0,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "faststart_20261104",
+  "preparation_timing_s": {
+    "observation_bridge": 3.701,
+    "executor_and_client": 11.424
+  }
+}

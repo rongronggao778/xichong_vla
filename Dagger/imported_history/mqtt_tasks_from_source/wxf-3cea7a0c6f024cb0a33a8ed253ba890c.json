@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-3cea7a0c6f024cb0a33a8ed253ba890c",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 59.284,
+  "queue_and_dispatch_s": 0.085,
+  "prepare_s": 13.208,
+  "start_preflight_s": 0.017,
+  "model_warmup_s": 0.261,
+  "error": "AGI1 inference exited with code 2: RuntimeError: cannot continue: ValueError: model_gripper_not_open_during_return",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/mqtt_tasks/wxf-3cea7a0c6f024cb0a33a8ed253ba890c.log",
+  "inference_status": "FAILED_CONTINUOUS",
+  "inference_error": "RuntimeError: cannot continue: ValueError: model_gripper_not_open_during_return",
+  "failure_phase": "PENDING",
+  "completed_windows": 22,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "dagger_agi1_20261201",
+  "preparation_timing_s": {
+    "observation_bridge": 3.301,
+    "executor_and_client": 9.821
+  }
+}

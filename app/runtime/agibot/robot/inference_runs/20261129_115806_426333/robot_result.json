@@ -1,0 +1,208 @@
+{
+  "status": "FAILED_CONTINUOUS",
+  "task_completed": false,
+  "motion_calls_attempted": 2,
+  "completed_windows": 1,
+  "planned_windows": 1,
+  "gripper_commands": 1,
+  "receipts": [
+    {
+      "sequence": 0,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.06159375866413743,
+        "acceleration_fraction": 0.11576160356548139,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0007654759683646262,
+        "gripper_acceleration_fraction": 0.0030619038734585047,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.5457775073369706,
+        -0.17767524221193734,
+        1.0786461993365548,
+        0.5627990863674872,
+        0.012540535812998917,
+        0.8264330961928252,
+        0.010404848032785304
+      ],
+      "planning_ms": 163.4591250003723,
+      "planner_phases_ms": {
+        "runtime_load": 6.438299999899755,
+        "ik": 22.05418199991982,
+        "collision_model_copy": 0.20707800013042288,
+        "collision_proof": 64.97596400004113,
+        "replay_total": 103.32187699987117
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 554.8572,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.5457131331729846,
+        -0.17767487702039475,
+        1.078709861267255,
+        0.5627584025080123,
+        0.0125397878319689,
+        0.8264607864530901,
+        0.01040685269901351
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 9.053732807096379e-05,
+      "endpoint_error_deg": 0.005644730128542433,
+      "converged_samples": 12,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 206.739485,
+        "translation_m": 8.602684689024289e-05,
+        "rotation_deg": 0.0032971003652631243,
+        "joint_change_rad": 9.585863826400143e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    }
+  ],
+  "execution_strategy": "strict_fresh",
+  "gripper_commands_attempted": 2,
+  "coupled_samples_completed": 8,
+  "workflow": {
+    "phase": "PLACEMENT",
+    "release_reference": null
+  },
+  "error": "RuntimeError: native collision/mode/error latched: 0/1/0: ; pairs=[],[]",
+  "failure_phase": "EXECUTING",
+  "failure_sequence": 1,
+  "last_feedback": {
+    "pose": [
+      0.5480839725980914,
+      -0.17767891848198372,
+      1.079469728487291,
+      0.5636996538107015,
+      0.012716967757710298,
+      0.8258170456405087,
+      0.010353074631546711
+    ],
+    "timestamp_ns": 1795924702086596453,
+    "joints": {
+      "idx01_body_joint1": -0.6972495889535635,
+      "idx02_body_joint2": 1.5698643509483565,
+      "idx03_body_joint3": -0.8707964365350049,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.0,
+      "idx11_head_joint1": 0.0,
+      "idx12_head_joint2": 0.0,
+      "idx13_head_joint3": 0.0,
+      "idx21_arm_l_joint1": 2.0230198551760363,
+      "idx22_arm_l_joint2": -1.2811014584206304,
+      "idx23_arm_l_joint3": -1.2046844877332041,
+      "idx24_arm_l_joint4": -1.9520605404579257,
+      "idx25_arm_l_joint5": -0.03289597831170947,
+      "idx26_arm_l_joint6": -0.33154022642371606,
+      "idx27_arm_l_joint7": -0.09199019132002272,
+      "idx61_arm_r_joint1": -1.0916196773903648,
+      "idx62_arm_r_joint2": -1.4329955169835724,
+      "idx63_arm_r_joint3": 1.19522485964641,
+      "idx64_arm_r_joint4": -2.1260302603500287,
+      "idx65_arm_r_joint5": 0.16717418500176962,
+      "idx66_arm_r_joint6": 0.6086342016264124,
+      "idx67_arm_r_joint7": -0.44920014812201636
+    },
+    "ends": {
+      "left_end_state": {
+        "controlled": true,
+        "type": 1,
+        "names": [
+          "idx31_gripper_l_inner_joint1"
+        ],
+        "end_states": [
+          {
+            "id": 0,
+            "enable": true,
+            "position": -0.0,
+            "velocity": 0.0,
+            "effort": 0.8235294117647058,
+            "current": 0.0,
+            "voltage": 0.0,
+            "temperature": 0.0,
+            "status": 0,
+            "err_code": 0
+          }
+        ]
+      },
+      "right_end_state": {
+        "controlled": true,
+        "type": 1,
+        "names": [
+          "idx71_gripper_r_inner_joint1"
+        ],
+        "end_states": [
+          {
+            "id": 0,
+            "enable": true,
+            "position": -0.00115264166666663,
+            "velocity": 0.0,
+            "effort": 22.470588235294116,
+            "current": 0.0,
+            "voltage": 0.0,
+            "temperature": 0.0,
+            "status": 0,
+            "err_code": 0
+          }
+        ]
+      }
+    }
+  },
+  "anchor_violation": null,
+  "controller_snapshot": null,
+  "monitor_timing": {
+    "last_tick_ns": 5895076306979,
+    "max_gap_ms": 1411.540343,
+    "phase": "feedback_loop",
+    "feedback_duration_ms": 0.737812
+  },
+  "safe_stop_required": false,
+  "clean_no_motion_failure": false,
+  "non_collision_failure": true,
+  "motion_started": true,
+  "collision_failure": false,
+  "final_feedback_error": "native collision/mode/error latched: 0/1/0: ; pairs=[],[]"
+}

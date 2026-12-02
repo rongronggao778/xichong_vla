@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "name": "xichong_agi1_inference_initial_pose",
+  "description": "用户确认的 AGI1 铣冲推理初始姿态，实机实时采集",
+  "robot_id": "G2A0104C300331",
+  "robot_host": "10.20.17.77",
+  "robot_model": "G2_t2_crsB",
+  "tool": "original_omnipicker",
+  "captured_at_robot": "2026-09-28T17:33:01.038532+08:00",
+  "feedback_timestamp_ns": 1774394139103974656,
+  "frame_id": "base_link",
+  "position_unit": "m",
+  "joint_unit": "rad",
+  "quaternion_order": "xyzw",
+  "target_joints": {
+    "idx01_body_joint1": -0.6974413062300917,
+    "idx02_body_joint2": 1.5701519268631488,
+    "idx03_body_joint3": -0.8713715883645896,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.0,
+    "idx21_arm_l_joint1": 2.0229805069709306,
+    "idx22_arm_l_joint2": -1.2809099105592265,
+    "idx23_arm_l_joint3": -1.2048599367858186,
+    "idx24_arm_l_joint4": -1.9519740143541089,
+    "idx25_arm_l_joint5": -0.03291467370256183,
+    "idx26_arm_l_joint6": -0.33086743203752933,
+    "idx27_arm_l_joint7": -0.09183367734275877,
+    "idx61_arm_r_joint1": -1.2604987781745867,
+    "idx62_arm_r_joint2": -1.3987845496204143,
+    "idx63_arm_r_joint3": 1.1431685025560163,
+    "idx64_arm_r_joint4": -2.2410258491673702,
+    "idx65_arm_r_joint5": 0.09179556750755972,
+    "idx66_arm_r_joint6": 0.4470008031673853,
+    "idx67_arm_r_joint7": -0.49755985119810364
+  },
+  "verified_on_destination": true,
+  "motion_commands_sent": 0,
+  "stationary_samples": 20,
+  "max_joint_drift_rad": 1.1984224905781105e-06,
+  "controller": {
+    "mode": 1,
+    "control_mode": 1,
+    "error_code": 0,
+    "error_msg": "",
+    "collision_enabled": true
+  },
+  "gripper_state": {
+    "left_end_state": {
+      "controlled": true,
+      "type": 1,
+      "names": [
+        "idx31_gripper_l_inner_joint1"
+      ],
+      "end_states": [
+        {
+          "id": 0,
+          "enable": true,
+          "position": -0.0,
+          "velocity": 0.0,
+          "effort": 0.8235294117647058,
+          "current": 0.0,
+          "voltage": 0.0,
+          "temperature": 0.0,
+          "status": 0,
+          "err_code": 0
+        }
+      ]
+    },
+    "right_end_state": {
+      "controlled": true,
+      "type": 1,
+      "names": [
+        "idx71_gripper_r_inner_joint1"
+      ],
+      "end_states": [
+        {
+          "id": 0,
+          "enable": true,
+          "position": -0.6964585416666668,
+          "velocity": 0.0,
+          "effort": 2.3529411764705883,
+          "current": 0.0,
+          "voltage": 0.0,
+          "temperature": 0.0,
+          "status": 0,
+          "err_code": 0
+        }
+      ]
+    }
+  },
+  "raw_joint_states": {
+    "timestamp": 1774394139103974656,
+    "nums": 22,
+    "states": [
+      {
+        "name": "idx01_body_joint1",
+        "mode": 0,
+        "position": -0.6974413062300917,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": -0.6974413062300917,
+        "motor_velocity": 0.0,
+        "motor_current": -0.3269999921321869,
+        "error_code": 0
+      },
+      {
+        "name": "idx02_body_joint2",
+        "mode": 0,
+        "position": 1.5701519268631488,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": 1.5701519268631488,
+        "motor_velocity": 0.0,
+        "motor_current": -8.28499984741211,
+        "error_code": 0
+      },
+      {
+        "name": "idx03_body_joint3",
+        "mode": 0,
+        "position": -0.8713715883645896,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": -0.8713715883645896,
+        "motor_velocity": 0.0,
+        "motor_current": -0.38499999046325684,
+        "error_code": 0
+      },
+      {
+        "name": "idx04_body_joint4",
+        "mode": 0,
+        "position": 0.0,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": 0.0,
+        "motor_velocity": 0.0,
+        "motor_current": -0.21400000154972076,
+        "error_code": 0
+      },
+      {
+        "name": "idx05_body_joint5",
+        "mode": 0,
+        "position": 0.0,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": 0.0,
+        "motor_velocity": 0.0,
+        "motor_current": 0.08500000089406967,
+        "error_code": 0
+      },
+      {
+        "name": "idx11_head_joint1",
+        "mode": 0,
+        "position": 0.0,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": 0.0,
+        "motor_velocity": 0.0,
+        "motor_current": -0.08299999684095383,
+        "error_code": 0
+      },
+      {
+        "name": "idx12_head_joint2",
+        "mode": 0,
+        "position": 0.0,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": 0.0,
+        "motor_velocity": 0.0,
+        "motor_current": -0.0010000000474974513,
+        "error_code": 0
+      },
+      {
+        "name": "idx13_head_joint3",
+        "mode": 0,
+        "position": 0.0,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": 0.0,
+        "motor_velocity": 0.0,
+        "motor_current": -0.1770000010728836,
+        "error_code": 0
+      },
+      {
+        "name": "idx21_arm_l_joint1",
+        "mode": 0,
+        "position": 2.0229805069709306,
+        "velocity": 0.0,
+        "effort": -0.091552734375,
+        "motor_position": 2.0229805069709306,
+        "motor_velocity": 0.0,
+        "motor_current": -25.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx22_arm_l_joint2",
+        "mode": 0,
+        "position": -1.2809099105592265,
+        "velocity": -0.0,
+        "effort": 1.861572265625,
+        "motor_position": -1.2809099105592265,
+        "motor_velocity": -0.0,
+        "motor_current": 2.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx23_arm_l_joint3",
+        "mode": 0,
+        "position": -1.2048599367858186,
+        "velocity": 0.0,
+        "effort": -0.8544921875,
+        "motor_position": -1.2048599367858186,
+        "motor_velocity": 0.0,
+        "motor_current": 11.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx24_arm_l_joint4",
+        "mode": 0,
+        "position": -1.9519740143541089,
+        "velocity": 0.0,
+        "effort": -8.880615234375,
+        "motor_position": -1.9519740143541089,
+        "motor_velocity": 0.0,
+        "motor_current": -130.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx25_arm_l_joint5",
+        "mode": 0,
+        "position": -0.03291467370256183,
+        "velocity": 0.0,
+        "effort": 0.0,
+        "motor_position": -0.03291467370256183,
+        "motor_velocity": 0.0,
+        "motor_current": 85.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx26_arm_l_joint6",
+        "mode": 0,
+        "position": -0.33086743203752933,
+        "velocity": -0.0010471975511965978,
+        "effort": -0.640869140625,
+        "motor_position": -0.33086743203752933,
+        "motor_velocity": -0.0010471975511965978,
+        "motor_current": -24.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx27_arm_l_joint7",
+        "mode": 0,
+        "position": -0.09183367734275877,
+        "velocity": -0.0,
+        "effort": 0.091552734375,
+        "motor_position": -0.09183367734275877,
+        "motor_velocity": -0.0,
+        "motor_current": -78.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx61_arm_r_joint1",
+        "mode": 0,
+        "position": -1.2604987781745867,
+        "velocity": -0.0008726646259971647,
+        "effort": 11.566162109375,
+        "motor_position": -1.2604987781745867,
+        "motor_velocity": -0.0008726646259971647,
+        "motor_current": 108.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx62_arm_r_joint2",
+        "mode": 0,
+        "position": -1.3987845496204143,
+        "velocity": 0.0,
+        "effort": 0.244140625,
+        "motor_position": -1.3987845496204143,
+        "motor_velocity": 0.0,
+        "motor_current": 19.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx63_arm_r_joint3",
+        "mode": 0,
+        "position": 1.1431685025560163,
+        "velocity": 0.0,
+        "effort": 2.105712890625,
+        "motor_position": 1.1431685025560163,
+        "motor_velocity": 0.0,
+        "motor_current": 70.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx64_arm_r_joint4",
+        "mode": 0,
+        "position": -2.2410258491673702,
+        "velocity": -0.0,
+        "effort": -6.011962890625,
+        "motor_position": -2.2410258491673702,
+        "motor_velocity": -0.0,
+        "motor_current": 151.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx65_arm_r_joint5",
+        "mode": 0,
+        "position": 0.09179556750755972,
+        "velocity": 0.0010471975511965978,
+        "effort": 0.0,
+        "motor_position": 0.09179556750755972,
+        "motor_velocity": 0.0010471975511965978,
+        "motor_current": 30.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx66_arm_r_joint6",
+        "mode": 0,
+        "position": 0.4470008031673853,
+        "velocity": 0.0,
+        "effort": -0.6103515625,
+        "motor_position": 0.4470008031673853,
+        "motor_velocity": 0.0,
+        "motor_current": 18.0,
+        "error_code": 0
+      },
+      {
+        "name": "idx67_arm_r_joint7",
+        "mode": 0,
+        "position": -0.49755985119810364,
+        "velocity": -0.0,
+        "effort": 0.030517578125,
+        "motor_position": -0.49755985119810364,
+        "motor_velocity": -0.0,
+        "motor_current": -39.0,
+        "error_code": 0
+      }
+    ]
+  },
+  "scope": "双臂、腰、头关节和基座坐标系末端姿态；不包含底盘导航地图位置。夹爪状态仅记录，不代表授权复位时自动开合。",
+  "target_left_pose_xyzw": [
+    0.3542487562489862,
+    0.17163810366692692,
+    0.7959590166441486,
+    0.6100263280392535,
+    -0.19614423368153022,
+    0.7452418442893307,
+    0.18441776544755026
+  ],
+  "target_right_pose_xyzw": [
+    0.5014290463490679,
+    -0.17678063157442758,
+    1.0546710959808305,
+    0.5209995998352341,
+    -0.001995874882814864,
+    0.8535497783829716,
+    0.002865183651692503
+  ],
+  "saved_at_inference_host": "2026-09-28T17:33:07.411363+08:00"
+}

@@ -1,0 +1,27 @@
+2026-11-05 新版有线网络配置
+
+机器人有线地址：10.42.1.101
+推理机当前有线地址：10.42.1.102
+新版 SSH 与 Worker MQTT 均切换到 10.42.1.101。
+观测、执行、规划器及停止通道共用该 SSH 配置。
+机器人本机总控仍连接本机 MQTT，不需要更换总控脚本。
+
+在前端停止旧 Worker 并等待退出后，执行：
+cd /home/minth/xichong_agi1_model_1030_faststart_test/app
+bash run_agi1_xichong_mqtt_worker.sh
+
+等待终端显示：
+AGI1 Xichong worker READY at 10.42.1.101:1883
+
+机器人端新版总控的启动命令仍为：
+python3 /data/wxf/wxf0721/test/work_vla_model_1030_faststart.py
+
+本次只修改新版目录中的通信地址和对应入口校验，原版程序未修改。
+模型、动作配置与参考位姿未修改。没有启停 Worker 或发送机器人动作。
+Worker 静态检查、各推理入口 dry-run、有线 SSH 和 MQTT TCP 连通性验证通过。
+配置改动在重新启动 Worker 后生效；实际图片传输耗时需看下一次任务日志。
+
+修改前备份：
+/home/minth/xichong_agi1_model_1030_faststart_test/backups/before_wired_20261105_090907/
+验证记录：
+/home/minth/xichong_agi1_model_1030_faststart_test/validation_faststart/wired_switch_20261105_090907.json

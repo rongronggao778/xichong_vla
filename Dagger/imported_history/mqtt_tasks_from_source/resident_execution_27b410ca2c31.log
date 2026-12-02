@@ -1,0 +1,49 @@
+[PREPARE] MQTT worker defers the fresh controller check until START; executor and policy client remain prewarmed.
+AGI1：连续机械臂/右夹爪联合推理，实际松爪后继续返回，终点反馈确认后完成。
+Ctrl+C 通过独立通道请求停止。夹爪动作仍需通过模型及到位检查。
+日志：/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261129_115642_328611
+推理已启动；按 Ctrl+C 停止。网络异常时请使用现场急停。
+[1/4] 复用 MQTT worker 已部署的机器人 release：0174cd5846038295
+[2/4] 复用 MQTT worker 常驻的官方 GR00T 模型
+[3/4] 启动机器人观测与所选执行模式：continuous
+[3.5/4] 被动桥已预热，等待点位 33 到位后的 START
+[3.5/4] 已收到 START，读取常驻执行桥最新健康状态
+[3.5/4] START 短复核通过，放行常驻策略客户端
+[4/4] 连续右臂推理：短段执行、反馈到位、新观测接续；到放料位保持夹持
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261129_115642_328611",
+  "errors": [],
+  "cleanup_errors": [],
+  "execution_scope": "placement_release_return",
+  "task_completed": true,
+  "task_completion_reason": "Paired release and fresh-model withdrawal endpoint verified.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "status": "PASS_COUPLED_WORKFLOW_MODEL_STATIONARY",
+  "motion_calls_attempted": 14,
+  "client_exit_code": 0,
+  "completed_windows": 14,
+  "robot_error": null,
+  "failure_phase": null,
+  "remote_run": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/20261129_115643_d83a81d2"
+}

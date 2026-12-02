@@ -1,0 +1,662 @@
+{
+  "status": "PASS_RECORDED_PURE_PLANNER_CACHE",
+  "scope": "recorded_inputs_pure_compute_no_GDK",
+  "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba",
+  "jobs": [
+    "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/offline_cache_bad79ec2292f_0/continuous/warmup",
+    "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/offline_cache_bad79ec2292f_1/continuous/warmup"
+  ],
+  "motor_commands_sent": 0,
+  "startup": {
+    "schema": "xichong_faststart_planner_v1",
+    "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba",
+    "socket": "/tmp/xichong-faststart-1001-0804d9f52d269a27.sock",
+    "pid": 311689,
+    "instance_id": "8adb8f108f7d48418b1a0b9c39703ada",
+    "preload_s": 12.521501222000552,
+    "static_asset_count": 31,
+    "motor_commands_sent": 0
+  },
+  "startup_wall_s": 12.956577090999417,
+  "info_before": {
+    "schema": "xichong_faststart_planner_v1",
+    "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba",
+    "instance_id": "8adb8f108f7d48418b1a0b9c39703ada",
+    "request_id": "4a3d0a3fbba64475b86b02ca2b448336",
+    "ok": true,
+    "assets": {
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link3.STL",
+        "dev": 25,
+        "ino": 1208131,
+        "size": 4084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "67fe324a96c63fdbd44256ddfb3d511131eb6daa08d7a1e3a3105fb43aa86848"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link5.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link5.STL",
+        "dev": 25,
+        "ino": 1208126,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "2b45f875053e8bdc3a13a805f3fc43fd5dafed30082111214fa3af2f1cc105d8"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link7.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link7.STL",
+        "dev": 25,
+        "ino": 1208135,
+        "size": 7284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "4ecd772398304bda3367eb43ee0f9487d1e2fcc5a8fba329d6851cb108caf27f"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/right_gripper.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/right_gripper.STL",
+        "dev": 25,
+        "ino": 1208393,
+        "size": 9484,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750270945041592,
+        "sha256": "b3971c9d69af35af7664e1c8cf2628ffd0420f1972ec198eacd21f0d21a5be0e"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link1.STL",
+        "dev": 25,
+        "ino": 1208122,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "7af31c161405f97b9b37cbcc13a46bd11e9ce1b0f97c6888072e46129774a084"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_2.STL",
+        "dev": 25,
+        "ino": 1207974,
+        "size": 7284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "8609fc426c6927990e4ea2368571ab61e880c8af0d536181ab18a04751c0aa2a"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link3.STL",
+        "dev": 25,
+        "ino": 1207972,
+        "size": 11584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "bc6c3c31efbd4ddddd45b37df71254491906534c7504766654966365812996c0"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link7.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link7.STL",
+        "dev": 25,
+        "ino": 1208128,
+        "size": 7284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "4ecd772398304bda3367eb43ee0f9487d1e2fcc5a8fba329d6851cb108caf27f"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_3.STL",
+        "dev": 25,
+        "ino": 1207975,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "edd696028af7230043e830076062536067b88ce5eb07eb8c59b095bb5b8942b9"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link5.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link5.STL",
+        "dev": 25,
+        "ino": 1208133,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "1d0745a8a7fc6776461bab506a2aef7aa51ebfe901b5c490eddefc478235f150"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_2.STL",
+        "dev": 25,
+        "ino": 1207970,
+        "size": 884,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "9095f6e240ae7a4ab51d168e8086cd76652d6d9c542053ff12235fe89aa2fe74"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_1.STL",
+        "dev": 25,
+        "ino": 1207969,
+        "size": 1284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "d1f022d21a440a48a523a088043380610410c5db794d9f7055ab9cc40d6ce404"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link6.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link6.STL",
+        "dev": 25,
+        "ino": 1208134,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "6da22567f4b8d4a781e08b1a01dcaf7fb18684c611b87b68e90eb3f64a3dd2ba"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link4.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link4.STL",
+        "dev": 25,
+        "ino": 1208132,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "ff8236c25ed70af3c4c4fda0d48c97dbf795e43d36868d2168e0658c5e51a434"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link2.STL",
+        "dev": 25,
+        "ino": 1207971,
+        "size": 11584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "92c0f4dfd3a1bd06ed973ec7cbbe7dcc93b6128ade9e04342a295c3e1787a823"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link6.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link6.STL",
+        "dev": 25,
+        "ino": 1208127,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "d8e625609a097c6df01ad732306d3d407e20cb35cd59dedbc716d3c08f6f9d36"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link2.STL",
+        "dev": 25,
+        "ino": 1208130,
+        "size": 3084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "82872fdf3f6ba615d8c295e065ab6a52da4621f0653add229a6adb70488764d4"
+      },
+      "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/continuous_profile.json": {
+        "resolved": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/continuous_profile.json",
+        "dev": 66309,
+        "ino": 7077945,
+        "size": 357804,
+        "mtime_ns": 1793791514641933421,
+        "ctime_ns": 1793791514641933421,
+        "sha256": "1486b5cdfa12dcd9ff64371b22615a4acc0e2acb3355cb6080c810cdd04bf277"
+      },
+      "/data/parameters/identify/urdf/G2_t2_crsB/G2_t2_crsB_omnipicker.urdf": {
+        "resolved": "/data/parameters/identify/urdf/G2_t2_crsB/G2_t2_crsB_omnipicker.urdf",
+        "dev": 66309,
+        "ino": 8650822,
+        "size": 59361,
+        "mtime_ns": 1780890003364140899,
+        "ctime_ns": 1780890003364140899,
+        "sha256": "75364172856000f4d277a8686e5f3a437266d09c07ad3dfc5e23e2e1d6295f15"
+      },
+      "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_joint_anchored_trajectory.py": {
+        "resolved": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_joint_anchored_trajectory.py",
+        "dev": 66309,
+        "ino": 7077961,
+        "size": 13779,
+        "mtime_ns": 1793791514645933530,
+        "ctime_ns": 1793791514645933530,
+        "sha256": "ef95bc58fc5e5ea0305cdd8b3dfa40e6e22fa09451b6c8859335afed71eed2f8"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/left_gripper.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/left_gripper.STL",
+        "dev": 25,
+        "ino": 1208392,
+        "size": 9484,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750270945041592,
+        "sha256": "cf288adaec4999bbd4754de888dadba86de08df07aacef28a7af734c7f0a2957"
+      },
+      "/home/agi/app/bin/motion-control/configuration/robot/G2_t2_crsB/model/right_arm.yaml": {
+        "resolved": "/home/agi/app/bin/motion-control/configuration/robot/G2_t2_crsB/model/right_arm.yaml",
+        "dev": 25,
+        "ino": 1049748,
+        "size": 2774,
+        "mtime_ns": 1781693531000000000,
+        "ctime_ns": 1781750264904642797,
+        "sha256": "a2f992fd000463fc8b4d99d97d40b8a87a9d19545ab8f69c88b6a0c35f97de3e"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link4.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link4.STL",
+        "dev": 25,
+        "ino": 1208125,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "2a359c11c87258efa5d9ba3a10d5469991de085584e950d361456597b7d7f43c"
+      },
+      "/home/agi/app/share/genie_robot_description/srdf/G2_t2_crsB/G2_t2_crsB_omnipicker.srdf": {
+        "resolved": "/home/agi/app/share/genie_robot_description/srdf/G2_t2_crsB/G2_t2_crsB_omnipicker.srdf",
+        "dev": 25,
+        "ino": 1208836,
+        "size": 37794,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750271013046082,
+        "sha256": "403fe717128701ac4cfbbbcaabe97329d2b39479d29217e41432ae5defa9ef86"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link5.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link5.STL",
+        "dev": 25,
+        "ino": 1207976,
+        "size": 13584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "4a998a0d51e09912c7f06f60f4dc68331aa3dbb0ad724541153330a62df48551"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_1.STL",
+        "dev": 25,
+        "ino": 1207973,
+        "size": 4684,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "b65824cce89eb1cca51a7b0e9ea278d1c687601dc188e9f92350c3d2ebf315e7"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link2.STL",
+        "dev": 25,
+        "ino": 1208123,
+        "size": 3084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "ef7db0c15078b0757148023145c3b730bd2bfe93a5f041f52d68b6dae4aa2c02"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/convex/camera_link.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/convex/camera_link.STL",
+        "dev": 25,
+        "ino": 1208365,
+        "size": 2084,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750270921040008,
+        "sha256": "59220d64a1062e9d6d86b58238e739bd54312d16bed4a34e5bd491e2a11f4a0a"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/head_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/head_link3.STL",
+        "dev": 25,
+        "ino": 1207979,
+        "size": 17784,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "37e5faf18e099bc8e21eae0940ece7b089299ae4b1e55d68e05e49422d39277c"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link3.STL",
+        "dev": 25,
+        "ino": 1208124,
+        "size": 3084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "3058e857f7c2b5a02710107e25e4f2aedc090da29008f8a3f1f23c2c39f8a722"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link1.STL",
+        "dev": 25,
+        "ino": 1208129,
+        "size": 2084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "14cbd59d3e0d870619a57f4fb7736ca3c1d1d659d9736f67a6fa803c7b058488"
+      }
+    },
+    "preload_s": 12.521501222000552,
+    "jobs_completed": 0,
+    "motor_commands_sent": 0
+  },
+  "calls": [
+    {
+      "wall_s": 0.0650101569999606,
+      "response": {
+        "schema": "xichong_faststart_planner_v1",
+        "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba",
+        "instance_id": "8adb8f108f7d48418b1a0b9c39703ada",
+        "request_id": "f4398534c1a74f2e8a394964e4eed0cf",
+        "ok": true,
+        "job": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/offline_cache_bad79ec2292f_0/continuous/warmup",
+        "planner_runtime_cache_hit": true,
+        "solve_ms": 57.324790000166104,
+        "jobs_completed": 1
+      },
+      "timing": {
+        "collision_model_cache_hit": true,
+        "collision_model_seconds": 0.00016573199991398724,
+        "planner_runtime_cache_hit": true,
+        "planner_runtime_load_seconds": 0.0037599910001517856,
+        "ik_seconds": 0.003018945999428979,
+        "collision_proof_seconds": 0.03642497500004538,
+        "planner_total_seconds": 0.0499078479997479
+      }
+    },
+    {
+      "wall_s": 0.06065935499918851,
+      "response": {
+        "schema": "xichong_faststart_planner_v1",
+        "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba",
+        "instance_id": "8adb8f108f7d48418b1a0b9c39703ada",
+        "request_id": "c273ad329b5540f8a16f14a58093e8c0",
+        "ok": true,
+        "job": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/offline_cache_bad79ec2292f_1/continuous/warmup",
+        "planner_runtime_cache_hit": true,
+        "solve_ms": 54.035226000451075,
+        "jobs_completed": 2
+      },
+      "timing": {
+        "collision_model_cache_hit": true,
+        "collision_model_seconds": 0.00016519299970241264,
+        "planner_runtime_cache_hit": true,
+        "planner_runtime_load_seconds": 0.003352063999955135,
+        "ik_seconds": 0.005109962999995332,
+        "collision_proof_seconds": 0.03446276599970588,
+        "planner_total_seconds": 0.04703359500035731
+      }
+    }
+  ],
+  "info_after": {
+    "schema": "xichong_faststart_planner_v1",
+    "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba",
+    "instance_id": "8adb8f108f7d48418b1a0b9c39703ada",
+    "request_id": "4ca6d4ebe31c47d0b3d1354be88fe13b",
+    "ok": true,
+    "assets": {
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link3.STL",
+        "dev": 25,
+        "ino": 1208131,
+        "size": 4084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "67fe324a96c63fdbd44256ddfb3d511131eb6daa08d7a1e3a3105fb43aa86848"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link5.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link5.STL",
+        "dev": 25,
+        "ino": 1208126,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "2b45f875053e8bdc3a13a805f3fc43fd5dafed30082111214fa3af2f1cc105d8"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link7.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link7.STL",
+        "dev": 25,
+        "ino": 1208135,
+        "size": 7284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "4ecd772398304bda3367eb43ee0f9487d1e2fcc5a8fba329d6851cb108caf27f"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/right_gripper.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/right_gripper.STL",
+        "dev": 25,
+        "ino": 1208393,
+        "size": 9484,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750270945041592,
+        "sha256": "b3971c9d69af35af7664e1c8cf2628ffd0420f1972ec198eacd21f0d21a5be0e"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link1.STL",
+        "dev": 25,
+        "ino": 1208122,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "7af31c161405f97b9b37cbcc13a46bd11e9ce1b0f97c6888072e46129774a084"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_2.STL",
+        "dev": 25,
+        "ino": 1207974,
+        "size": 7284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "8609fc426c6927990e4ea2368571ab61e880c8af0d536181ab18a04751c0aa2a"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link3.STL",
+        "dev": 25,
+        "ino": 1207972,
+        "size": 11584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "bc6c3c31efbd4ddddd45b37df71254491906534c7504766654966365812996c0"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link7.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link7.STL",
+        "dev": 25,
+        "ino": 1208128,
+        "size": 7284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "4ecd772398304bda3367eb43ee0f9487d1e2fcc5a8fba329d6851cb108caf27f"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_3.STL",
+        "dev": 25,
+        "ino": 1207975,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "edd696028af7230043e830076062536067b88ce5eb07eb8c59b095bb5b8942b9"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link5.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link5.STL",
+        "dev": 25,
+        "ino": 1208133,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "1d0745a8a7fc6776461bab506a2aef7aa51ebfe901b5c490eddefc478235f150"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_2.STL",
+        "dev": 25,
+        "ino": 1207970,
+        "size": 884,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "9095f6e240ae7a4ab51d168e8086cd76652d6d9c542053ff12235fe89aa2fe74"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/base_link_1.STL",
+        "dev": 25,
+        "ino": 1207969,
+        "size": 1284,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "d1f022d21a440a48a523a088043380610410c5db794d9f7055ab9cc40d6ce404"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link6.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link6.STL",
+        "dev": 25,
+        "ino": 1208134,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "6da22567f4b8d4a781e08b1a01dcaf7fb18684c611b87b68e90eb3f64a3dd2ba"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link4.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link4.STL",
+        "dev": 25,
+        "ino": 1208132,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "ff8236c25ed70af3c4c4fda0d48c97dbf795e43d36868d2168e0658c5e51a434"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link2.STL",
+        "dev": 25,
+        "ino": 1207971,
+        "size": 11584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "92c0f4dfd3a1bd06ed973ec7cbbe7dcc93b6128ade9e04342a295c3e1787a823"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link6.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link6.STL",
+        "dev": 25,
+        "ino": 1208127,
+        "size": 1584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "d8e625609a097c6df01ad732306d3d407e20cb35cd59dedbc716d3c08f6f9d36"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link2.STL",
+        "dev": 25,
+        "ino": 1208130,
+        "size": 3084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "82872fdf3f6ba615d8c295e065ab6a52da4621f0653add229a6adb70488764d4"
+      },
+      "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/continuous_profile.json": {
+        "resolved": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/continuous_profile.json",
+        "dev": 66309,
+        "ino": 7077945,
+        "size": 357804,
+        "mtime_ns": 1793791514641933421,
+        "ctime_ns": 1793791514641933421,
+        "sha256": "1486b5cdfa12dcd9ff64371b22615a4acc0e2acb3355cb6080c810cdd04bf277"
+      },
+      "/data/parameters/identify/urdf/G2_t2_crsB/G2_t2_crsB_omnipicker.urdf": {
+        "resolved": "/data/parameters/identify/urdf/G2_t2_crsB/G2_t2_crsB_omnipicker.urdf",
+        "dev": 66309,
+        "ino": 8650822,
+        "size": 59361,
+        "mtime_ns": 1780890003364140899,
+        "ctime_ns": 1780890003364140899,
+        "sha256": "75364172856000f4d277a8686e5f3a437266d09c07ad3dfc5e23e2e1d6295f15"
+      },
+      "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_joint_anchored_trajectory.py": {
+        "resolved": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_joint_anchored_trajectory.py",
+        "dev": 66309,
+        "ino": 7077961,
+        "size": 13779,
+        "mtime_ns": 1793791514645933530,
+        "ctime_ns": 1793791514645933530,
+        "sha256": "ef95bc58fc5e5ea0305cdd8b3dfa40e6e22fa09451b6c8859335afed71eed2f8"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/left_gripper.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/swept_hull/left_gripper.STL",
+        "dev": 25,
+        "ino": 1208392,
+        "size": 9484,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750270945041592,
+        "sha256": "cf288adaec4999bbd4754de888dadba86de08df07aacef28a7af734c7f0a2957"
+      },
+      "/home/agi/app/bin/motion-control/configuration/robot/G2_t2_crsB/model/right_arm.yaml": {
+        "resolved": "/home/agi/app/bin/motion-control/configuration/robot/G2_t2_crsB/model/right_arm.yaml",
+        "dev": 25,
+        "ino": 1049748,
+        "size": 2774,
+        "mtime_ns": 1781693531000000000,
+        "ctime_ns": 1781750264904642797,
+        "sha256": "a2f992fd000463fc8b4d99d97d40b8a87a9d19545ab8f69c88b6a0c35f97de3e"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link4.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link4.STL",
+        "dev": 25,
+        "ino": 1208125,
+        "size": 2584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "2a359c11c87258efa5d9ba3a10d5469991de085584e950d361456597b7d7f43c"
+      },
+      "/home/agi/app/share/genie_robot_description/srdf/G2_t2_crsB/G2_t2_crsB_omnipicker.srdf": {
+        "resolved": "/home/agi/app/share/genie_robot_description/srdf/G2_t2_crsB/G2_t2_crsB_omnipicker.srdf",
+        "dev": 25,
+        "ino": 1208836,
+        "size": 37794,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750271013046082,
+        "sha256": "403fe717128701ac4cfbbbcaabe97329d2b39479d29217e41432ae5defa9ef86"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link5.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link5.STL",
+        "dev": 25,
+        "ino": 1207976,
+        "size": 13584,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "4a998a0d51e09912c7f06f60f4dc68331aa3dbb0ad724541153330a62df48551"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/body_link4_1.STL",
+        "dev": 25,
+        "ino": 1207973,
+        "size": 4684,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "b65824cce89eb1cca51a7b0e9ea278d1c687601dc188e9f92350c3d2ebf315e7"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link2.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link2.STL",
+        "dev": 25,
+        "ino": 1208123,
+        "size": 3084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "ef7db0c15078b0757148023145c3b730bd2bfe93a5f041f52d68b6dae4aa2c02"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/convex/camera_link.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/gripper/omnipicker/convex/camera_link.STL",
+        "dev": 25,
+        "ino": 1208365,
+        "size": 2084,
+        "mtime_ns": 1781530644000000000,
+        "ctime_ns": 1781750270921040008,
+        "sha256": "59220d64a1062e9d6d86b58238e739bd54312d16bed4a34e5bd491e2a11f4a0a"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/head_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/G2/T2/convex/head_link3.STL",
+        "dev": 25,
+        "ino": 1207979,
+        "size": 17784,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270601018880,
+        "sha256": "37e5faf18e099bc8e21eae0940ece7b089299ae4b1e55d68e05e49422d39277c"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link3.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_l_link3.STL",
+        "dev": 25,
+        "ino": 1208124,
+        "size": 3084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "3058e857f7c2b5a02710107e25e4f2aedc090da29008f8a3f1f23c2c39f8a722"
+      },
+      "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link1.STL": {
+        "resolved": "/home/agi/app/share/genie_robot_description/meshes/arm/crsB/convex/arm_r_link1.STL",
+        "dev": 25,
+        "ino": 1208129,
+        "size": 2084,
+        "mtime_ns": 1781530643000000000,
+        "ctime_ns": 1781750270813032877,
+        "sha256": "14cbd59d3e0d870619a57f4fb7736ca3c1d1d659d9736f67a6fa803c7b058488"
+      }
+    },
+    "preload_s": 12.521501222000552,
+    "jobs_completed": 2,
+    "motor_commands_sent": 0
+  },
+  "different_anchor_hashes": true,
+  "cold_baseline_wall_s": 12.626663189999817,
+  "baseline_job_times_s": [
+    12.626663189999817,
+    0.049947771999541146
+  ],
+  "baseline_semantics_equal": true,
+  "gdk_imported": false,
+  "service_exit_code": 0,
+  "service_final_output": "FASTSTART_PLANNER_STOPPED={\"pid\": 311689, \"motor_commands_sent\": 0}\n",
+  "elapsed_s": 25.948524417000044
+}

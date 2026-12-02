@@ -1,0 +1,107 @@
+{
+  "status": "BLOCKED_NO_MOTION",
+  "task_completed": false,
+  "motion_calls_attempted": 0,
+  "completed_windows": 0,
+  "planned_windows": 0,
+  "gripper_commands": 0,
+  "receipts": [],
+  "execution_strategy": "strict_fresh",
+  "error": "RuntimeError: session interrupted or deadline reached",
+  "failure_phase": "PREWARMED",
+  "failure_sequence": 0,
+  "last_feedback": {
+    "pose": [
+      0.5040459603435612,
+      -0.17589604085617214,
+      1.0508132403778656,
+      0.5456652204957565,
+      0.013518901122699862,
+      0.8377449794050722,
+      0.015813157032906214
+    ],
+    "timestamp_ns": 1774362309819681460,
+    "joints": {
+      "idx01_body_joint1": -0.6970578716770354,
+      "idx02_body_joint2": 1.5698643509483565,
+      "idx03_body_joint3": -0.8707005778967408,
+      "idx04_body_joint4": 0.0,
+      "idx05_body_joint5": 0.0,
+      "idx11_head_joint1": 0.0,
+      "idx12_head_joint2": 0.0,
+      "idx13_head_joint3": 0.0,
+      "idx21_arm_l_joint1": 2.0230182572793822,
+      "idx22_arm_l_joint2": -1.281094467622769,
+      "idx23_arm_l_joint3": -1.2046969513271055,
+      "idx24_arm_l_joint4": -1.9520514324469975,
+      "idx25_arm_l_joint5": -0.03289525925821515,
+      "idx26_arm_l_joint6": -0.33154094547721036,
+      "idx27_arm_l_joint7": -0.09198971195102651,
+      "idx61_arm_r_joint1": -1.2553152014288564,
+      "idx62_arm_r_joint2": -1.3933578928461872,
+      "idx63_arm_r_joint3": 1.1390631864724374,
+      "idx64_arm_r_joint4": -2.2428589562088934,
+      "idx65_arm_r_joint5": 0.09173253048455755,
+      "idx66_arm_r_joint6": 0.5195827819376811,
+      "idx67_arm_r_joint7": -0.4892531055472048
+    },
+    "ends": {
+      "left_end_state": {
+        "controlled": true,
+        "type": 1,
+        "names": [
+          "idx31_gripper_l_inner_joint1"
+        ],
+        "end_states": [
+          {
+            "id": 0,
+            "enable": true,
+            "position": -0.0,
+            "velocity": 0.0,
+            "effort": 0.47058823529411764,
+            "current": 0.0,
+            "voltage": 0.0,
+            "temperature": 0.0,
+            "status": 0,
+            "err_code": 0
+          }
+        ]
+      },
+      "right_end_state": {
+        "controlled": true,
+        "type": 1,
+        "names": [
+          "idx71_gripper_r_inner_joint1"
+        ],
+        "end_states": [
+          {
+            "id": 0,
+            "enable": true,
+            "position": -0.002305937500000041,
+            "velocity": 0.0,
+            "effort": 22.352941176470587,
+            "current": 0.0,
+            "voltage": 0.0,
+            "temperature": 0.0,
+            "status": 0,
+            "err_code": 0
+          }
+        ]
+      }
+    }
+  },
+  "anchor_violation": null,
+  "controller_snapshot": null,
+  "monitor_timing": {
+    "last_tick_ns": 1970647811972,
+    "max_gap_ms": 1651.615362,
+    "phase": "startup",
+    "feedback_duration_ms": 0.310077
+  },
+  "safe_stop_required": false,
+  "clean_no_motion_failure": false,
+  "non_collision_failure": false,
+  "motion_started": false,
+  "collision_failure": false,
+  "final_feedback_error": "unhealthy state 0/1/0: "
+}

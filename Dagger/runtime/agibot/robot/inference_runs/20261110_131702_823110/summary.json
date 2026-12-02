@@ -1,0 +1,38 @@
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261110_131702_823110",
+  "errors": [],
+  "cleanup_errors": [
+    "Command '['ssh', '-T', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=5', '-o', 'ServerAliveInterval=5', '-o', 'ServerAliveCountMax=3', '-o', 'IdentitiesOnly=yes', '-i', '/home/minth/.ssh/id_ed25519', 'agi@10.42.1.101', 'python3 -c \\'\\nimport json,os,signal,sys\\nfrom pathlib import Path\\nrun=Path(sys.argv[1]); path=run/\"runtime.json\"\\nif path.exists():\\n state=json.loads(path.read_text()); pid=state[\"pid\"]\\n cmd=Path(f\"/proc/{pid}/cmdline\")\\n if cmd.exists():\\n  raw=cmd.read_bytes()\\n  assert b\"robot_runtime.py\" in raw and str(run).encode() in raw, \"PID identity mismatch\"\\n  os.kill(pid,signal.SIGINT)\\n  print(\"STOP_REQUESTED=\"+str(pid))\\n\\' /data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/20261110_131704_46d5df4d']' returned non-zero exit status 255."
+  ],
+  "execution_scope": "placement_release_return",
+  "task_completed": false,
+  "task_completion_reason": "Full placement/release/return not completed.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "client_error": "TimeoutError: timed out",
+  "status": "UNKNOWN_INSPECT_ROBOT_RESULT",
+  "motion_calls_attempted": null,
+  "client_exit_code": 1,
+  "completed_windows": 0,
+  "remote_run": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/20261110_131704_46d5df4d"
+}

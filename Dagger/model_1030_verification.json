@@ -1,0 +1,51 @@
+{
+  "status": "PASS_DEPLOYED_NOT_STARTED",
+  "selected_model": "/home/huang/grr/g2_datasets/xichong_1017/model_1030",
+  "checkpoint_identity": {
+    "schema": 1,
+    "model_path": "/home/huang/grr/g2_datasets/xichong_1017/model_1030",
+    "checkpoint_fingerprint": "68061d0bded53e0484efccb3d564b9e6a8c0f5f18d609a793fa5f0115fa5746a"
+  },
+  "inference_directory": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/model_1030",
+  "controller_entry": "/data/wxf/wxf0721/test/pick_place_vla_model_1030.py",
+  "changes": [
+    "model config and warmup path",
+    "three real cameras and dual-arm observation",
+    "delivered 16-state/14-action contract and Chinese task prompt",
+    "right-arm-only execution with unchanged initial pose and H4_x2 profile",
+    "three renamed-directory symlink repairs",
+    "SDPA runtime overlay for installed FlashAttention CUDA failure",
+    "new model-pinned controller copies"
+  ],
+  "verification": {
+    "cpu_tests_run": 138,
+    "cpu_tests_passed": 135,
+    "pre_existing_obsolete_source_assertions_skipped": 3,
+    "baseline_failures_reproduced": true,
+    "controller_tests_passed": 4,
+    "offline_gpu_predictions": "PASS_OFFLINE_INFERENCE",
+    "worker_real_warmup": "PASS_RECORDED_POLICY_WARMUP",
+    "dry_run": "PASS_LOCAL_ONLY",
+    "worker_check_only": "PASS",
+    "model_identity_matches_controller": true,
+    "worker_lock_free": true,
+    "ports_5567_and_15567_free": true
+  },
+  "original_model_host_files_unchanged": 237,
+  "original_controller_files_unchanged": true,
+  "initial_pose_and_motion_profiles_unchanged": true,
+  "worker_started": false,
+  "controller_started": false,
+  "robot_actions_started": false,
+  "temporary_offline_policy_stopped": true,
+  "real_robot_placement_verified": false,
+  "evidence": [
+    "model_install_receipt.json",
+    "controller_install_receipt.json",
+    "deployed_tests.log",
+    "baseline_mqtt_tests.log",
+    "offline_inference_sdpa.json",
+    "real_worker_warmup.json",
+    "deployed_dry_run.json"
+  ]
+}

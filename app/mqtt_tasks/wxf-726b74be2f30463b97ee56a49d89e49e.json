@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-726b74be2f30463b97ee56a49d89e49e",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 19.268,
+  "queue_and_dispatch_s": 0.09,
+  "prepare_s": 12.349,
+  "start_preflight_s": 0.007,
+  "model_warmup_s": 0.254,
+  "error": "AGI1 inference exited with code 1: ValueError: fresh coupled workflow must start holding the workpiece",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/mqtt_tasks/wxf-726b74be2f30463b97ee56a49d89e49e.log",
+  "inference_status": "BLOCKED_NO_MOTION",
+  "inference_error": "ValueError: fresh coupled workflow must start holding the workpiece",
+  "failure_phase": "ARMING",
+  "completed_windows": 0,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "faststart_20261104",
+  "preparation_timing_s": {
+    "observation_bridge": 3.282,
+    "executor_and_client": 8.977
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "release": "eff77485f63f9fca",
+  "unit_tests_passed": 29,
+  "original_failure_heartbeat_ms": 111.372239,
+  "root_cause_status": "Synchronous RPC blocking risk removed; historical scheduling stall not conclusively reproduced.",
+  "tests": [
+    {
+      "status": "PASS_READ_ONLY_CADENCE",
+      "motion_commands": 0,
+      "controller_resets": 0,
+      "elapsed_s": 30.035620164002466,
+      "ticks": 4206,
+      "image_pairs": 129,
+      "max_tick_gap_ms": 33.289376,
+      "max_tick_duration_ms": 27.285833,
+      "max_joint_drift_rad": 1.9174759848528122e-06,
+      "controller_modes": [
+        0
+      ],
+      "hold_max_gap_ms": 35.761179,
+      "test": "camera_feedback"
+    },
+    {
+      "status": "PASS_READ_ONLY_CADENCE",
+      "motion_commands": 0,
+      "controller_resets": 0,
+      "elapsed_s": 30.104761258000508,
+      "ticks": 4080,
+      "image_pairs": 106,
+      "max_tick_gap_ms": 41.770914,
+      "max_tick_duration_ms": 26.524707,
+      "max_joint_drift_rad": 1.438106988646548e-06,
+      "controller_modes": [
+        0
+      ],
+      "hold_max_gap_ms": 39.914273,
+      "test": "camera_feedback_with_h16_ik"
+    }
+  ]
+}

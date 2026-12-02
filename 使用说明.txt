@@ -1,0 +1,72 @@
+铣冲 model_1030 缩短等待测试版
+版本：faststart_20261104
+
+一、启动顺序
+在原总控任务已结束后，先在旧 Worker 的前端终端按 Ctrl+C，等其退出。
+新旧版使用相同的模型端口和机器人，因此不要同时运行。
+
+1. 推理机 10.20.15.152（minth）启动新 Worker：
+cd /home/minth/xichong_agi1_model_1030_faststart_test/app
+bash run_agi1_xichong_mqtt_worker.sh
+
+等待终端打印 “AGI1 Xichong worker READY”。
+模型加载和纯规划器预加载均完成后才会 READY。
+
+2. 机器人工控机 10.20.17.77（agi）运行新总控：
+python3 /data/wxf/wxf0721/test/work_vla_model_1030_faststart.py
+
+两个入口必须配套使用。新版 MQTT topic 为 /wxf/agi1/xichong-faststart/*。
+既有主服务/现场操作步骤沿用当前方式。
+本次未启动完整 Worker、总控或执行机器人动作。
+
+二、本次优化
+1. 纯规划器常驻：URDF、IK 和碰撞模型在 Worker 启动时加载一次，跨任务复用。
+   每个任务仍读取自己的当前观测、关节锚点和模型预测，重新规划并执行原碰撞验证。
+2. START 复用已初始化的执行端：通过现有通道执行原控制器检查，省去再次 SSH
+   启动 Python、初始化 GDK/DDS 的重复开销。核查仍在 START 后执行，读取实时状态。
+总控仅更换独立测试版通信入口；PREPARE、导航、START、完成后续流程顺序不变。
+模型、初始位姿、H4_x2 动作参数、完成判定和原检查标准不变。
+模型仍为 /home/minth/xichong_agi1_model_1030_local/models/model_1030。
+新目录复用原模型、Python 环境和模型依赖；请保留原目录。
+
+三、已完成的验证
+335 项相关推理功能回归通过，10 项总控离线测试通过。
+最后调整进程可用性报告后，重跑相关 54 项测试通过。
+静态启动检查及机器人侧新文件语法检查通过。
+推理机原 291 个文件及工控机原 37 个文件的 SHA256 校验均未变化。
+完整历史测试库中，依赖 .78 旧绝对路径、已废弃人工确认流程或旧源码文本的测试
+不属于本次 335 项结果；初次历史测试输出保存在 regression_initial.log。
+
+机器人上的纯规划计算测试（无 GDK、无电机命令）：
+  原算法首次冷加载和规划：12.627 秒。
+  新版 Worker 启动时纯规划器预加载：12.957 秒（每次启动一次）。
+  预加载后两个独立任务规划调用：0.065 / 0.061 秒。
+  两个任务使用不同当前关节锚点，轨迹及碰撞验证结果与原算法一致。
+  测试进程退出码 0，socket 已清理。
+这不是实际 GO 到位后的节省时间；原准备与导航存在重叠，整段等待和成功率需实机验证。
+START 通道复用的实机耗时也需下一次现场运行确认。
+
+验证记录：
+/home/minth/xichong_agi1_model_1030_faststart_test/validation_faststart/
+其中 planner_benchmark.json 为实测计算结果。
+新版任务日志：app/mqtt_tasks/<task_id>.log
+新版任务结果：app/mqtt_tasks/<task_id>.json
+关注 prepare_s、start_preflight_s、start_command_to_activation_s、preparation_timing_s。
+START 检查记录：app/mqtt_tasks/<task_id>.start_check.json。
+
+四、备份位置
+推理机：
+/home/minth/xichong_agi1_model_1030_faststart_test/backups/inference_before_20261104_191629/inference_code.tar.gz
+工控机：
+/data/wxf/wxf0721/backups/faststart_before_20261104_191613/
+工控机备份在推理机的副本：
+/home/minth/xichong_agi1_model_1030_faststart_test/backups/controller_20261104_191613/
+
+五、切回原版
+在任务结束后，用 Ctrl+C 停止测试版 Worker，等待退出。
+推理机：
+cd /home/minth/xichong_agi1_model_1030_local/app
+bash run_agi1_xichong_mqtt_worker.sh
+工控机：
+python3 /data/wxf/wxf0721/test/work_vla_model_1030.py
+原版代码未被覆盖，无需还原备份即可切回。

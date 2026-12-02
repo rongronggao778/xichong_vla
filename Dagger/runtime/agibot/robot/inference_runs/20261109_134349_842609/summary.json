@@ -1,0 +1,41 @@
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261109_134349_842609",
+  "errors": [
+    "KeyboardInterrupt: "
+  ],
+  "cleanup_errors": [
+    "robot children did not all exit"
+  ],
+  "execution_scope": "receding_horizon_station_hold",
+  "task_completed": false,
+  "task_completion_reason": "This entry point has no station-arrival completion check.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "status": "INTERRUPTED",
+  "robot_status": "BLOCKED_NO_MOTION",
+  "motion_calls_attempted": 0,
+  "completed_windows": 0,
+  "robot_error": "RuntimeError: session interrupted or deadline reached",
+  "failure_phase": "PREWARMED",
+  "remote_run": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/20261109_134351_e9ace3b4"
+}

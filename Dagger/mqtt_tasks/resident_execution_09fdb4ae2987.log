@@ -1,0 +1,47 @@
+[PREPARE] MQTT worker defers the fresh controller check until START; executor and policy client remain prewarmed.
+AGI1：连续机械臂/右夹爪联合推理，实际松爪后继续返回，终点反馈确认后完成。
+Ctrl+C 通过独立通道请求停止。夹爪动作仍需通过模型及到位检查。
+日志：/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261201_200612_061209
+推理已启动；按 Ctrl+C 停止。网络异常时请使用现场急停。
+[1/4] 复用 MQTT worker 已部署的机器人 release：e0baa4854536247f
+[2/4] 复用 MQTT worker 常驻的官方 GR00T 模型
+[3/4] 启动机器人观测与所选执行模式：continuous
+[3.5/4] 被动桥已预热，等待点位 33 到位后的 START
+正在停止：用户按下 Ctrl+C / 收到终止信号
+机器人反馈已确认停止。
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261201_200612_061209",
+  "errors": [
+    "KeyboardInterrupt: "
+  ],
+  "cleanup_errors": [
+    "Command '['ssh', '-T', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=5', '-o', 'ServerAliveInterval=5', '-o', 'ServerAliveCountMax=3', '-o', 'IdentitiesOnly=yes', '-i', '/home/minth/.ssh/id_ed25519', 'agi@10.42.1.101', 'bash /data/wxf/vla_runtime/dagger_agi1/bridges/groot_n17_xichong_agi1/releases/e0baa4854536247f/robot_boot.sh serve --mode continuous --run /data/wxf/vla_runtime/dagger_agi1/bridges/groot_n17_xichong_agi1/runs/20261201_200613_1dad16d9 --external-observation --task-id dagger-agi1-20261201-200542-085cf2ec --checkpoint-identity-json \\'{\"schema\":1,\"model_path\":\"/home/minth/xichong_agi1_model_1030_local/models/model_1030\",\"checkpoint_fingerprint\":\"68061d0bded53e0484efccb3d564b9e6a8c0f5f18d609a793fa5f0115fa5746a\"}\\'']' timed out after 35 seconds"
+  ],
+  "execution_scope": "receding_horizon_station_hold",
+  "task_completed": false,
+  "task_completion_reason": "This entry point has no station-arrival completion check.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "status": "INTERRUPTED",
+  "remote_run": "/data/wxf/vla_runtime/dagger_agi1/bridges/groot_n17_xichong_agi1/runs/20261201_200613_1dad16d9"
+}

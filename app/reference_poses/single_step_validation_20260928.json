@@ -1,0 +1,83 @@
+{
+  "status": "BLOCKED_OBSERVATION_LATENCY",
+  "robot_id": "G2A0104C300331",
+  "robot_host": "10.20.17.77",
+  "saved_at": "2026-09-28T18:11:37.293224+08:00",
+  "local_tests_passed": 12,
+  "native_collision_equivalence": {
+    "samples": 30,
+    "collision_cases": 10,
+    "clear_cases": 20,
+    "pairs": 392,
+    "motion_commands": 0
+  },
+  "attempts": [
+    {
+      "run": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/runtime/agibot/runs/20260928_180542_6570aac1",
+      "status": "BLOCKED_NO_MOTION",
+      "motion_calls_attempted": 0,
+      "error": "RuntimeError: ValueError: IK/collision preflight failed",
+      "inference_ms": 91.7972179595381,
+      "observation_timing_ms": {
+        "request_roundtrip_ms": 185.8396870084107,
+        "decode_and_hash_ms": 5.0969329895451665
+      },
+      "planning_ms": []
+    },
+    {
+      "run": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/runtime/agibot/runs/20260928_180726_acbb6e12",
+      "status": "BLOCKED_NO_MOTION",
+      "motion_calls_attempted": 0,
+      "error": "ValueError: request-to-submission budget exceeded: 256.620 ms",
+      "inference_ms": 89.396629948169,
+      "observation_timing_ms": {
+        "request_roundtrip_ms": 268.94030801486224,
+        "decode_and_hash_ms": 10.455725016072392
+      },
+      "planning_ms": [
+        266.38800500222715
+      ]
+    },
+    {
+      "run": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/runtime/agibot/runs/20260928_180852_9f706d17",
+      "status": "BLOCKED_NO_MOTION",
+      "motion_calls_attempted": 0,
+      "error": "ValueError: prediction expired: 650.357 ms",
+      "inference_ms": 103.0006860382855,
+      "observation_timing_ms": {
+        "request_roundtrip_ms": 295.9624290233478,
+        "decode_and_hash_ms": 10.167135042138398
+      },
+      "planning_ms": [
+        69.82651600264944
+      ]
+    },
+    {
+      "run": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/runtime/agibot/runs/20260928_181000_e3d09ba2",
+      "status": "BLOCKED_NO_MOTION",
+      "motion_calls_attempted": 0,
+      "error": "ValueError: prediction expired: 721.688 ms",
+      "inference_ms": 97.94356604106724,
+      "observation_timing_ms": {
+        "request_roundtrip_ms": 494.60979097057134,
+        "decode_and_hash_ms": 10.47990401275456
+      },
+      "planning_ms": []
+    }
+  ],
+  "network": {
+    "route_interface": "wlp3s0",
+    "source_ip": "10.20.17.249",
+    "wired_eno1": "DOWN"
+  },
+  "single_step_enabled": false,
+  "full_execution_enabled": false,
+  "motion_commands_sent": 0,
+  "limits_unchanged": {
+    "prediction_age_ms": 650,
+    "request_budget_ms": 250,
+    "max_translation_mm": 5,
+    "max_rotation_deg": 0.3
+  },
+  "next_step": "Use a stable wired robot network and rerun --single-step-shadow. Do not enable real execution until shadow passes."
+}

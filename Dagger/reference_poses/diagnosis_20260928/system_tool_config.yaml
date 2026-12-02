@@ -1,0 +1,51 @@
+left_arm_tool:
+  enable_id: 0  #激活工具号
+  load_tools:
+    - tool_id: 0
+      tool_name: "left_tool0"
+      tool_config_file: ""
+      payload:
+        mass: 0.0
+        mass_center: [0.0, 0.0, 0.0]
+        inertia: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      tcp: 
+        tcp_position: [0.0, 0.0, 0.0]
+        tcp_orienation: [0.0, 0.0, 0.0]
+
+    - tool_id: 1
+      tool_name: "left_tool1"
+      tool_config_file: ""
+      payload:
+        mass: 0.0
+        mass_center: [0.0, 0.0, 0.0]
+        inertia: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      tcp: 
+        tcp_position: [0.0, 0.0, 0.0]
+        tcp_orienation: [0.0, 0.0, 0.0]  
+
+right_arm_tool:
+  enable_id: 0  #激活工具号
+  load_tools:
+    - tool_id: 0
+      tool_name: "right_tool0"
+      tool_config_file: ""
+      payload:
+        mass: 0.0
+        mass_center: [0.0, 0.0, 0.0]
+        inertia: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      tcp: 
+        tcp_position: [0.0, 0.0, 0.0]
+        tcp_orienation: [0.0, 0.0, 0.0]
+
+    - tool_id: 1
+      tool_name: "right_tool1"
+      tool_config_file: ""
+      payload:
+        mass: 0.0
+        mass_center: [0.0, 0.0, 0.0]
+        inertia: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+      tcp: 
+        tcp_position: [0.0, 0.0, 0.0]
+        tcp_orienation: [0.0, 0.0, 0.0]  
+
+tool_config_path: "/data/parameters/system_tool_config.yaml"

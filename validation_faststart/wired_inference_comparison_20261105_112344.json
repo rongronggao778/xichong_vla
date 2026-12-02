@@ -1,0 +1,216 @@
+{
+  "scope": "latest_two_actual_wired_inferences_vs_two_previous_wifi_failures",
+  "date": "2026-11-05",
+  "runs": [
+    {
+      "kind": "wifi",
+      "task_id": "wxf-c4dec988f01c4335aa0ed92a814b37e0",
+      "run": "20261105_082930_103471",
+      "client_path": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261105_082930_103471/client.json",
+      "status": "FAILED_CONTINUOUS",
+      "discard_count": 10,
+      "prediction_count": 10,
+      "completed_windows": 0,
+      "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+      "robot_ssh": "agi@10.20.17.77",
+      "metrics": {
+        "image_receive_ms": {
+          "n": 10,
+          "mean": 1997.0234381,
+          "minimum": 722.94148,
+          "maximum": 5086.841614,
+          "sum": 19970.234381
+        },
+        "snapshot_including_decode_ms": {
+          "n": 10,
+          "mean": 2308.055798600003,
+          "minimum": 928.1634750000194,
+          "maximum": 5238.8927459999195,
+          "sum": 23080.55798600003
+        },
+        "prediction_call_ms": {
+          "n": 10,
+          "mean": 103.71872750004059,
+          "minimum": 99.50283799980753,
+          "maximum": 107.32585799996741,
+          "sum": 1037.1872750004059
+        },
+        "client_observation_age_ms": {
+          "n": 10,
+          "mean": 2444.571761999987,
+          "minimum": 1059.8419489998341,
+          "maximum": 5369.962158000105,
+          "sum": 24445.71761999987
+        }
+      },
+      "task_timing": {
+        "elapsed_s": 54.397,
+        "prepare_s": 15.338,
+        "start_preflight_s": 0.153,
+        "model_warmup_s": 0.25
+      }
+    },
+    {
+      "kind": "wifi",
+      "task_id": "wxf-360aa385e88a4e3fba6f1e4324e35944",
+      "run": "20261105_083113_126766",
+      "client_path": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261105_083113_126766/client.json",
+      "status": "FAILED_CONTINUOUS",
+      "discard_count": 9,
+      "prediction_count": 9,
+      "completed_windows": 0,
+      "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+      "robot_ssh": "agi@10.20.17.77",
+      "metrics": {
+        "image_receive_ms": {
+          "n": 9,
+          "mean": 2329.860169111111,
+          "minimum": 907.420321,
+          "maximum": 4718.124618,
+          "sum": 20968.741522
+        },
+        "snapshot_including_decode_ms": {
+          "n": 9,
+          "mean": 2507.776360333259,
+          "minimum": 1032.4192939999648,
+          "maximum": 4938.325986999871,
+          "sum": 22569.987242999334
+        },
+        "prediction_call_ms": {
+          "n": 9,
+          "mean": 104.19278700000076,
+          "minimum": 98.35754300002009,
+          "maximum": 107.17044600005465,
+          "sum": 937.7350830000069
+        },
+        "client_observation_age_ms": {
+          "n": 9,
+          "mean": 2646.690614555562,
+          "minimum": 1179.005393000034,
+          "maximum": 5084.510368999839,
+          "sum": 23820.21553100006
+        }
+      },
+      "task_timing": {
+        "elapsed_s": 53.283,
+        "prepare_s": 24.017,
+        "start_preflight_s": 0.067,
+        "model_warmup_s": 0.258
+      }
+    },
+    {
+      "kind": "wired",
+      "task_id": "wxf-78dd1f7de6634cbb9fac47b31e9ec7c7",
+      "run": "20261105_110020_279493",
+      "client_path": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261105_110020_279493/client.json",
+      "status": "PASS_COUPLED_WORKFLOW_MODEL_STATIONARY",
+      "discard_count": 0,
+      "prediction_count": 15,
+      "completed_windows": 14,
+      "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+      "robot_ssh": "agi@10.42.1.101",
+      "metrics": {
+        "image_receive_ms": {
+          "n": 15,
+          "mean": 4.3040753333333335,
+          "minimum": 3.356651,
+          "maximum": 7.56481,
+          "sum": 64.56112999999999
+        },
+        "snapshot_including_decode_ms": {
+          "n": 15,
+          "mean": 65.5508564665979,
+          "minimum": 45.56079399981172,
+          "maximum": 113.39785099971778,
+          "sum": 983.2628469989686
+        },
+        "prediction_call_ms": {
+          "n": 15,
+          "mean": 99.77345526670736,
+          "minimum": 98.00843899984102,
+          "maximum": 102.32400200038683,
+          "sum": 1496.6018290006105
+        },
+        "client_observation_age_ms": {
+          "n": 15,
+          "mean": 194.01389466668857,
+          "minimum": 163.46411000008536,
+          "maximum": 221.62565400007412,
+          "sum": 2910.2084200003287
+        }
+      },
+      "task_timing": {
+        "elapsed_s": 50.604,
+        "prepare_s": 12.495,
+        "start_preflight_s": 0.023,
+        "model_warmup_s": 0.24,
+        "start_command_to_activation_s": 0.273,
+        "activation_to_execution_complete_s": 27.155
+      }
+    },
+    {
+      "kind": "wired",
+      "task_id": "wxf-4a570e67a37c4b2da98988d31873bcb2",
+      "run": "20261105_110159_068024",
+      "client_path": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261105_110159_068024/client.json",
+      "status": "PASS_COUPLED_WORKFLOW_MODEL_STATIONARY",
+      "discard_count": 0,
+      "prediction_count": 17,
+      "completed_windows": 16,
+      "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+      "robot_ssh": "agi@10.42.1.101",
+      "metrics": {
+        "image_receive_ms": {
+          "n": 17,
+          "mean": 4.183309764705882,
+          "minimum": 3.114375,
+          "maximum": 11.288513,
+          "sum": 71.116266
+        },
+        "snapshot_including_decode_ms": {
+          "n": 17,
+          "mean": 67.30019523526126,
+          "minimum": 44.32918000020436,
+          "maximum": 97.07517799961352,
+          "sum": 1144.1033189994414
+        },
+        "prediction_call_ms": {
+          "n": 17,
+          "mean": 98.96555694119931,
+          "minimum": 96.36250699986704,
+          "maximum": 102.88945399997829,
+          "sum": 1682.4144680003883
+        },
+        "client_observation_age_ms": {
+          "n": 17,
+          "mean": 199.2820307646747,
+          "minimum": 169.51315800002754,
+          "maximum": 227.17375199989033,
+          "sum": 3387.79452299947
+        }
+      },
+      "task_timing": {
+        "elapsed_s": 53.381,
+        "prepare_s": 12.397,
+        "start_preflight_s": 0.006,
+        "model_warmup_s": 0.246,
+        "start_command_to_activation_s": 0.301,
+        "activation_to_execution_complete_s": 30.402
+      }
+    }
+  ],
+  "image_receive_weighted_mean_ms": {
+    "wifi": 2154.682942263158,
+    "wired": 4.239918625
+  },
+  "image_receive_speed_ratio": 508.1896924998551,
+  "image_receive_reduction_percent": 99.80322308485225,
+  "newer_pre_start_failure": {
+    "task_id": "wxf-8c32064e78734c14898bdc9775a406b6",
+    "phase": "PREWARMED",
+    "reason": "PLC is_placeable remained 0; no START; supervisor reached 600-second lifetime",
+    "included_in_image_latency_sample": false
+  },
+  "physical_placement_independently_verified": false,
+  "program_modified": false
+}

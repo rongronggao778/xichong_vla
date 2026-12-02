@@ -1,0 +1,19 @@
+FASTSTART_PLANNER_READY={"schema": "xichong_faststart_planner_v1", "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba", "socket": "/tmp/xichong-faststart-1001-0804d9f52d269a27.sock", "pid": 364359, "instance_id": "3792f48febf04dce82c68a8211957ef7", "preload_s": 12.527409225000156, "static_asset_count": 31, "motor_commands_sent": 0}
+FASTSTART_PLANNER_READY={"schema": "xichong_faststart_planner_v1", "source": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba", "socket": "/tmp/xichong-faststart-1001-0804d9f52d269a27.sock", "pid": 100546, "instance_id": "40f45e29f515407baab33cc939d287a2", "preload_s": 12.539765174999957, "static_asset_count": 31, "motor_commands_sent": 0}
+Timeout, server 10.20.17.77 not responding.
+Traceback (most recent call last):
+  File "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_faststart_planner_service.py", line 236, in <module>
+    main()
+  File "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_faststart_planner_service.py", line 232, in main
+    serve(service,address,owner_stdin=args.owner_stdin,ready_callback=ready,stop_check=lambda:stopped)
+  File "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_faststart_planner_service.py", line 159, in serve
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable
+Traceback (most recent call last):
+  File "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_faststart_planner_service.py", line 236, in <module>
+    main()
+  File "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_faststart_planner_service.py", line 232, in main
+    serve(service,address,owner_stdin=args.owner_stdin,ready_callback=ready,stop_check=lambda:stopped)
+  File "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/releases/da0929b8995afeba/g2_faststart_planner_service.py", line 159, in serve
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+BlockingIOError: [Errno 11] Resource temporarily unavailable

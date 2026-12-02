@@ -1,0 +1,21 @@
+# arm_fc_calibration：末端载荷质心标定(tool) + 关节力矩传感器标定(torque)
+tool_calib:
+  # 关节角单位：度（runner 内会转为弧度）
+  calib_start_posture:
+    - [0, 0, 0, -120, -150, -50, 0]
+    - [0, 0, 0, -120, -150, -50, 0]
+  calib_end_posture:
+    - [0, 0, 0, -30, 60, 0, 50]
+    - [0, 0, 0, -30, 60, 0, -50]
+  calib_points_num: 8
+  sample_data_num: 500
+  min_valid_mass: 0.1
+  arm_calib_enable: [true, true]
+  gravity: [0, 0, -9.8]
+  run_without_load: true
+
+torque_sensor_calib:
+  # 空列表则仅在当前位标定；每行为 14 维关节角 [rad]
+  calib_postures: []
+  sample_data_num: 100
+  calibration_delta_threshold: 15.0

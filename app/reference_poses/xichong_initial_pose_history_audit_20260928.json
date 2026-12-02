@@ -1,0 +1,81 @@
+{
+  "status": "HISTORICAL_AUDIT_NO_REPLACEMENT",
+  "comparisons": [
+    {
+      "source": "/home/huang/grr/Isaac-GR00T/agibot/reports/agi2_training_reset_20260916_second/plan.json",
+      "target": [
+        0.49760115146636963,
+        -0.17737607657909393,
+        1.0580904483795166,
+        0.5152680316783386,
+        -0.007703725088911229,
+        0.8565985684902575,
+        -0.02604612467387319
+      ],
+      "position_difference_mm": 5.167137003503017,
+      "orientation_difference_deg": 3.4580429094334093
+    },
+    {
+      "source": "/home/huang/grr/Isaac-GR00T/agibot/reports/agi2_mirror_reset_20260917_latest/plan.json",
+      "target": [
+        0.5013276782582788,
+        -0.1767806258513658,
+        1.054714035408598,
+        0.5209178223401022,
+        -0.001996231004928651,
+        0.8535996892615403,
+        0.0028649472635284656
+      ],
+      "position_difference_mm": 0.11008762110235046,
+      "orientation_difference_deg": 0.010978587360483646
+    }
+  ],
+  "right_joint_comparison": [
+    {
+      "name": "idx61_arm_r_joint1",
+      "historical_rad": -1.5748719120138561,
+      "current_saved_rad": -1.2604987781745867,
+      "difference_deg": 18.012253761291504
+    },
+    {
+      "name": "idx62_arm_r_joint2",
+      "historical_rad": -1.4093142391621536,
+      "current_saved_rad": -1.3987845496204143,
+      "difference_deg": 0.6033067703247023
+    },
+    {
+      "name": "idx63_arm_r_joint3",
+      "historical_rad": 1.2526600964010746,
+      "current_saved_rad": 1.1431685025560163,
+      "difference_deg": -6.2734062194824185
+    },
+    {
+      "name": "idx64_arm_r_joint4",
+      "historical_rad": -2.2774473467617375,
+      "current_saved_rad": -2.2410258491673702,
+      "difference_deg": 2.086798095703127
+    },
+    {
+      "name": "idx65_arm_r_joint5",
+      "historical_rad": -0.011920468828860074,
+      "current_saved_rad": 0.09179556750755972,
+      "difference_deg": 5.9424911499023425
+    },
+    {
+      "name": "idx66_arm_r_joint6",
+      "historical_rad": 0.20312721924458646,
+      "current_saved_rad": 0.4470008031673853,
+      "difference_deg": 13.97292709350586
+    },
+    {
+      "name": "idx67_arm_r_joint7",
+      "historical_rad": -0.35941577323807355,
+      "current_saved_rad": -0.49755985119810364,
+      "difference_deg": -7.9150726318359395
+    }
+  ],
+  "conclusion": "No later Xichong correction found in inspected local records. Explicit September 20 initial-pose correction belongs to AGI3 Zhewan. Same end pose does not imply same redundant-arm joint configuration.",
+  "remote_agi2_status": "SSH timeout 10.20.17.19",
+  "motion_commands": 0,
+  "canonical_pose_overwritten": false
+}

@@ -1,0 +1,174 @@
+{
+  "urdf": "/data/parameters/identify/urdf/G2_t2_crsB/G2_t2_crsB_omnipicker.urdf",
+  "srdf": "/home/agi/app/share/genie_robot_description/srdf/G2_t2_crsB/G2_t2_crsB_omnipicker.srdf",
+  "robot_id": "G2A0104C300331",
+  "target_joints": {
+    "idx01_body_joint1": -0.6975371648683558,
+    "idx02_body_joint2": 1.570247785501413,
+    "idx03_body_joint3": -0.8715633056411178,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.0,
+    "idx21_arm_l_joint1": 2.022693226373929,
+    "idx22_arm_l_joint2": -1.2801921970921513,
+    "idx23_arm_l_joint3": -1.20410531868629,
+    "idx24_arm_l_joint4": -1.9519741687168244,
+    "idx25_arm_l_joint5": -0.033065670033897154,
+    "idx26_arm_l_joint6": -0.33089729799018075,
+    "idx27_arm_l_joint7": -0.09087132679736562,
+    "idx61_arm_r_joint1": -1.2447205815351574,
+    "idx62_arm_r_joint2": -1.366033844358837,
+    "idx63_arm_r_joint3": 1.114364833195869,
+    "idx64_arm_r_joint4": -2.241026292200645,
+    "idx65_arm_r_joint5": 0.12439967425063125,
+    "idx66_arm_r_joint6": 0.4423866744535359,
+    "idx67_arm_r_joint7": -0.5446526678675402
+  },
+  "old_right_fk": [
+    0.4588145102593877,
+    -0.19909649396125964,
+    0.9927697381647749,
+    0.5209178148716197,
+    -0.001996327830580845,
+    0.8535996937698846,
+    0.0028648945057584943
+  ],
+  "ik_arm_joints": {
+    "left": [
+      2.022693226373929,
+      -1.2801921970921513,
+      -1.20410531868629,
+      -1.9519741687168244,
+      -0.033065670033897154,
+      -0.33089729799018075,
+      -0.09087132679736562
+    ],
+    "right": [
+      -1.2447205815351574,
+      -1.366033844358837,
+      1.114364833195869,
+      -2.241026292200645,
+      0.12439967425063125,
+      0.4423866744535359,
+      -0.5446526678675402
+    ]
+  },
+  "motion_calls": 0,
+  "motion": {
+    "mode": "0",
+    "control_mode": "1",
+    "error_code": "0",
+    "error_msg": "Collision detected\n"
+  },
+  "unknown_model_joints": [
+    "idx111_chassis_lwheel_front_joint1",
+    "idx112_chassis_lwheel_front_joint2",
+    "idx121_chassis_lwheel_rear_joint1",
+    "idx122_chassis_lwheel_rear_joint2",
+    "idx131_chassis_rwheel_front_joint1",
+    "idx132_chassis_rwheel_front_joint2",
+    "idx141_chassis_rwheel_rear_joint1",
+    "idx142_chassis_rwheel_rear_joint2"
+  ],
+  "model_nq": 50,
+  "start_joint_positions": {
+    "idx01_body_joint1": -0.6975371648683558,
+    "idx02_body_joint2": 1.570247785501413,
+    "idx03_body_joint3": -0.8715633056411178,
+    "idx04_body_joint4": 0.0,
+    "idx05_body_joint5": 0.0,
+    "idx11_head_joint1": 0.0,
+    "idx12_head_joint2": 0.0,
+    "idx13_head_joint3": 0.0,
+    "idx21_arm_l_joint1": 2.1825728321389097,
+    "idx22_arm_l_joint2": -1.1264528257631923,
+    "idx23_arm_l_joint3": -1.3662687508701192,
+    "idx24_arm_l_joint4": -2.01611574320806,
+    "idx25_arm_l_joint5": -0.05836389434258083,
+    "idx26_arm_l_joint6": -0.49472773916846974,
+    "idx27_arm_l_joint7": -0.3431915295612018,
+    "idx61_arm_r_joint1": -1.5666959242435288,
+    "idx62_arm_r_joint2": -1.4202089482208022,
+    "idx63_arm_r_joint3": 0.8393707980502083,
+    "idx64_arm_r_joint4": -2.0919047005630294,
+    "idx65_arm_r_joint5": -0.24239365198923635,
+    "idx66_arm_r_joint6": 0.09897891191583047,
+    "idx67_arm_r_joint7": -0.680996629396442,
+    "idx31_gripper_l_inner_joint1": -0.0,
+    "idx71_gripper_r_inner_joint1": -0.698662265625,
+    "idx32_gripper_l_inner_joint3": 0.0,
+    "idx33_gripper_l_inner_joint4": 0.0,
+    "idx39_gripper_l_inner_joint0": 0.0,
+    "idx41_gripper_l_outer_joint1": 0.0,
+    "idx42_gripper_l_outer_joint3": 0.0,
+    "idx43_gripper_l_outer_joint4": 0.0,
+    "idx49_gripper_l_outer_joint0": 0.0,
+    "idx72_gripper_r_inner_joint3": -0.06986622656250001,
+    "idx73_gripper_r_inner_joint4": -0.17466556640625,
+    "idx79_gripper_r_inner_joint0": 0.4890635859375,
+    "idx81_gripper_r_outer_joint1": 0.698662265625,
+    "idx82_gripper_r_outer_joint3": -0.06986622656250001,
+    "idx83_gripper_r_outer_joint4": 0.17466556640625,
+    "idx89_gripper_r_outer_joint0": -0.4890635859375
+  },
+  "start_fk": [
+    0.43428195006490755,
+    -0.10232150129994154,
+    0.9370965123940569,
+    0.5211884914672684,
+    0.021889867074582205,
+    0.8530349516719621,
+    0.014654736693079337
+  ],
+  "start_fk_error_m": 2.0753798863073165e-07,
+  "target_fk": [
+    0.501327678257575,
+    -0.17678062585145882,
+    1.0547140354091666,
+    0.5209178223401641,
+    -0.0019962310049185424,
+    0.8535996892615023,
+    0.0028649472635437294
+  ],
+  "saved_cartesian_target": [
+    0.5013276782582788,
+    -0.1767806258513658,
+    1.054714035408598,
+    0.5209178223401022,
+    -0.001996231004928651,
+    0.8535996892615403,
+    0.0028649472635284656
+  ],
+  "target_position_error_m": 9.096535578228093e-13,
+  "target_rotation_error_deg": 0.0,
+  "geometry_count": 35,
+  "pairs_before_srdf": 566,
+  "pairs_after_srdf": 392,
+  "samples": 185,
+  "joint_limit_violations": [],
+  "self_collisions": [],
+  "minimum_self_clearance_m": 0.021061577368494833,
+  "closest_pair": {
+    "fraction": 0.0,
+    "pair": [
+      "body_link5_0",
+      "arm_r_link5_0"
+    ]
+  },
+  "eef_path_bounds": [
+    [
+      0.43428195006490755,
+      -0.17678062585145882,
+      0.9370965123940569
+    ],
+    [
+      0.501327678257575,
+      -0.10232150129994154,
+      1.0547140354091666
+    ]
+  ],
+  "environment_checked": false,
+  "scope": "sampled straight joint interpolation only; no environment/workpiece geometry, no continuous collision or dynamics proof"
+}

@@ -1,0 +1,1414 @@
+{
+  "status": "PASS_COUPLED_WORKFLOW_MODEL_STATIONARY",
+  "task_completed": true,
+  "motion_calls_attempted": 13,
+  "completed_windows": 13,
+  "planned_windows": 13,
+  "gripper_commands": 13,
+  "receipts": [
+    {
+      "sequence": 0,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.11125136740660187,
+        "acceleration_fraction": 0.19219459485766632,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0007654760265722871,
+        "gripper_acceleration_fraction": 0.0015309520531445742,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.581952149757525,
+        -0.1815963632957154,
+        1.0957985118520948,
+        0.5594871922561786,
+        0.011516006480443514,
+        0.8287309418482101,
+        0.006818307665307333
+      ],
+      "planning_ms": 92.51186499932373,
+      "planner_phases_ms": {
+        "runtime_load": 4.320695999922464,
+        "ik": 6.948606000150903,
+        "collision_model_copy": 0.19057899953622837,
+        "collision_proof": 39.77919699900667,
+        "replay_total": 56.42139699921245
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 605.10828,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.5821088632421059,
+        -0.1815962233464992,
+        1.0956836944871917,
+        0.559566535005952,
+        0.011516962219157774,
+        0.8286773511501963,
+        0.006819103560550818
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 0.00019427342360331008,
+      "endpoint_error_deg": 0.010972572287239803,
+      "converged_samples": 16,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 201.618508,
+        "translation_m": 0.00010557702679411335,
+        "rotation_deg": 0.006254360090167966,
+        "joint_change_rad": 9.585863826422347e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 1,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.06155834192890097,
+        "acceleration_fraction": 0.15123061903985602,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0005766478889994528,
+        "gripper_acceleration_fraction": 0.0011532957779989057,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.6401984767397538,
+        -0.18727565085504216,
+        1.1005928000724712,
+        0.5779502804579199,
+        0.012037022293400649,
+        0.8159679144822376,
+        0.0049945919180331205
+      ],
+      "planning_ms": 111.97174700100732,
+      "planner_phases_ms": {
+        "runtime_load": 7.84099900010915,
+        "ik": 6.9980299995222595,
+        "collision_model_copy": 0.30519500069203787,
+        "collision_proof": 40.11019899917301,
+        "replay_total": 60.99678800092079
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 435.86478,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.6401990484785381,
+        -0.18727576363433324,
+        1.1005916892204815,
+        0.5779518322219216,
+        0.012036856402951572,
+        0.8159668099879888,
+        0.004995870022725758
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.2544307669487286e-06,
+      "endpoint_error_deg": 0.0002635382267360193,
+      "converged_samples": 18,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 211.263602,
+        "translation_m": 0.0001030813916604807,
+        "rotation_deg": 0.005235485597091786,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 2,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.06308053937937075,
+        "acceleration_fraction": 0.15535069936688517,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0015309519949369133,
+        "gripper_acceleration_fraction": 0.006123807979747653,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.6817603497913096,
+        -0.1921157836489086,
+        1.0939996910422656,
+        0.5905217441351087,
+        0.015993893802068955,
+        0.8068431038429774,
+        0.005698319551212384
+      ],
+      "planning_ms": 198.9177129999007,
+      "planner_phases_ms": {
+        "runtime_load": 12.130695999076124,
+        "ik": 35.48699999919336,
+        "collision_model_copy": 6.363638998664101,
+        "collision_proof": 53.320059001634945,
+        "replay_total": 125.87688300118316
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 618.24706,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.6817598042296615,
+        -0.19211620249869574,
+        1.0939983480500581,
+        0.5905235962635389,
+        0.01599302719972676,
+        0.8068417577392483,
+        0.005699412707107113
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.5088739925147245e-06,
+      "endpoint_error_deg": 0.00030723041991217895,
+      "converged_samples": 13,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 209.764395,
+        "translation_m": 7.218072007959055e-05,
+        "rotation_deg": 0.009246945447447572,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 3,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.028843611714372663,
+        "acceleration_fraction": 0.07154363676775466,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0005766478889994528,
+        "gripper_acceleration_fraction": 0.0011532957779989057,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7030934831623226,
+        -0.19299698333442275,
+        1.0903014061191167,
+        0.598081293913299,
+        0.01789000793567933,
+        0.801227487597771,
+        0.00363683994966641
+      ],
+      "planning_ms": 160.75184000146692,
+      "planner_phases_ms": {
+        "runtime_load": 11.385571999198874,
+        "ik": 5.1849729989044135,
+        "collision_model_copy": 0.18830999943020288,
+        "collision_proof": 80.99390699862852,
+        "replay_total": 101.71718599849555
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 528.75298,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7030917678304125,
+        -0.19299636121489996,
+        1.0903019212471405,
+        0.5980803443283035,
+        0.01789028562011704,
+        0.8012281947869049,
+        0.0036358337539543813
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.8959834237741795e-06,
+      "endpoint_error_deg": 0.00018087109560082043,
+      "converged_samples": 12,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 202.936867,
+        "translation_m": 2.177977260492587e-05,
+        "rotation_deg": 0.00564295799100384,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 4,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.021788532186661325,
+        "acceleration_fraction": 0.05447133046665331,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0005766478889994528,
+        "gripper_acceleration_fraction": 0.0011532957779989057,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7158898273302172,
+        -0.19433384423639366,
+        1.0820900998472696,
+        0.6065519474885256,
+        0.017410405950304568,
+        0.7948530380506025,
+        0.0005105528867389891
+      ],
+      "planning_ms": 88.3538630005205,
+      "planner_phases_ms": {
+        "runtime_load": 3.7241130012262147,
+        "ik": 4.027693001262378,
+        "collision_model_copy": 0.15915600124571938,
+        "collision_proof": 38.19760400074301,
+        "replay_total": 51.22246199971414
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 371.95116,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7158888217994749,
+        -0.194333164629134,
+        1.0820906556680154,
+        0.6065512394757783,
+        0.017410918857682738,
+        0.7948535674748789,
+        0.0005099680248938591
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.3348763248761493e-06,
+      "endpoint_error_deg": 0.00013493945822873668,
+      "converged_samples": 12,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 203.766298,
+        "translation_m": 1.69424480320382e-05,
+        "rotation_deg": 0.005304866357695184,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 5,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.013555096706970193,
+        "acceleration_fraction": 0.033339160293265335,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.0005766478889994528,
+        "gripper_acceleration_fraction": 0.0011532957779989057,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7254125994165221,
+        -0.1945577252678418,
+        1.0726014050235706,
+        0.6146109887639243,
+        0.01790820129648738,
+        0.7886267236375292,
+        -0.0007208201524994213
+      ],
+      "planning_ms": 131.21220500033814,
+      "planner_phases_ms": {
+        "runtime_load": 3.659575000710902,
+        "ik": 4.489506000027177,
+        "collision_model_copy": 0.17307900088781025,
+        "collision_proof": 67.90366399945924,
+        "replay_total": 96.6554830010864
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 435.16812,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7254118282996186,
+        -0.1945568894691233,
+        1.072602699136669,
+        0.6146099636976498,
+        0.017909332738787847,
+        0.7886274952191161,
+        -0.000722570998545287
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.7227621682553305e-06,
+      "endpoint_error_deg": 0.0002804955042983492,
+      "converged_samples": 12,
+      "settling": {
+        "stable": true,
+        "samples": 10,
+        "duration_ms": 223.308528,
+        "translation_m": 1.1035666065217245e-05,
+        "rotation_deg": 0.003341206253330725,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 6,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.01177255659898302,
+        "acceleration_fraction": 0.027106252086191995,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.004592855635564774,
+        "gripper_acceleration_fraction": 0.010716663207858801,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7322463292444017,
+        -0.1949458906332645,
+        1.0665199232550509,
+        0.6227749412016347,
+        0.017826760819372258,
+        0.7821879623737384,
+        -0.0039459761287439785
+      ],
+      "planning_ms": 115.80470800072362,
+      "planner_phases_ms": {
+        "runtime_load": 3.356339999299962,
+        "ik": 7.68538299962529,
+        "collision_model_copy": 0.37304199940990657,
+        "collision_proof": 57.19459700048901,
+        "replay_total": 75.26846600012504
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 411.89064,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7322459579113672,
+        -0.1949459929772067,
+        1.0665209246955616,
+        0.6227747609064539,
+        0.01782661694269457,
+        0.7821881036283725,
+        -0.003947081014872817
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.0729611370383906e-06,
+      "endpoint_error_deg": 0.00013033407707596715,
+      "converged_samples": 11,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 202.772174,
+        "translation_m": 1.5909296946275636e-05,
+        "rotation_deg": 0.0027025904287087898,
+        "joint_change_rad": 6.39957609949171e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 7,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.008298401166488834,
+        "acceleration_fraction": 0.020746002916222084,
+        "configured_dynamics_fraction": 1.0,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": false,
+        "gripper_velocity_fraction": 0.004035554138999422,
+        "gripper_acceleration_fraction": 0.008071108277998841,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7365658130687577,
+        -0.19641083014666996,
+        1.058139378622998,
+        0.6307064591030753,
+        0.02018681494158668,
+        0.7757574751153017,
+        -0.001481469171847917
+      ],
+      "planning_ms": 99.59008900113986,
+      "planner_phases_ms": {
+        "runtime_load": 4.484697999942,
+        "ik": 5.747709999923245,
+        "collision_model_copy": 0.1724640005704714,
+        "collision_proof": 44.401972998457495,
+        "replay_total": 58.61311099943123
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 467.02458,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7365650470444276,
+        -0.19640994481050097,
+        1.0581423881595828,
+        0.6307003847506183,
+        0.02018828293818498,
+        0.7757623747230957,
+        -0.0014818472974290748
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 3.2292296080989527e-06,
+      "endpoint_error_deg": 0.0009109952841832339,
+      "converged_samples": 11,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 208.016878,
+        "translation_m": 3.1693141117751134e-05,
+        "rotation_deg": 0.00402105718085479,
+        "joint_change_rad": 8.604673482048852e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 8,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.0056924186308277,
+        "acceleration_fraction": 0.01628855023871832,
+        "configured_dynamics_fraction": 0.3,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": true,
+        "gripper_velocity_fraction": 0.011850612155429527,
+        "gripper_acceleration_fraction": 0.03135598248110613,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7359157904150134,
+        -0.19818520681634239,
+        1.051804288933479,
+        0.6393312259228777,
+        0.02163694661490382,
+        0.7686268758080161,
+        0.0003897264975388398
+      ],
+      "planning_ms": 93.55695200065384,
+      "planner_phases_ms": {
+        "runtime_load": 4.255311001543305,
+        "ik": 4.721854000308667,
+        "collision_model_copy": 0.16669400065438822,
+        "collision_proof": 44.7556290000648,
+        "replay_total": 58.83830600032525
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 460.66258,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7359160052125072,
+        -0.1981849648079337,
+        1.0518040105570534,
+        0.6393328646909567,
+        0.02163681584899153,
+        0.7686255166178013,
+        0.0003892685315185386
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 4.268482957530413e-07,
+      "endpoint_error_deg": 0.00024998515689389543,
+      "converged_samples": 10,
+      "settling": {
+        "stable": true,
+        "samples": 10,
+        "duration_ms": 220.945697,
+        "translation_m": 2.7517730193271578e-05,
+        "rotation_deg": 0.00572336885414883,
+        "joint_change_rad": 8.269115184700304e-05
+      },
+      "workflow": {
+        "phase": "PLACEMENT",
+        "release_reference": null
+      }
+    },
+    {
+      "sequence": 9,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.021219961807533938,
+        "acceleration_fraction": 0.053049904518834845,
+        "configured_dynamics_fraction": 0.3,
+        "execution_phase": "PLACEMENT",
+        "near_release_dynamics": true,
+        "gripper_velocity_fraction": 0.07750444859266281,
+        "gripper_acceleration_fraction": 0.15500889718532562,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7446207612163189,
+        -0.19985080316381906,
+        1.0487042082999094,
+        0.6480904023536946,
+        0.025649750767799746,
+        0.7611190519339469,
+        0.004325441682198462
+      ],
+      "planning_ms": 156.89834100157896,
+      "planner_phases_ms": {
+        "runtime_load": 7.503650000217021,
+        "ik": 9.595362998879864,
+        "collision_model_copy": 0.17769400074030273,
+        "collision_proof": 64.64409299951512,
+        "replay_total": 97.53337599977385
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 441.94518,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7446199665097601,
+        -0.19985026372283776,
+        1.0487047470724633,
+        0.6480897350731178,
+        0.02565044541622333,
+        0.761119596060298,
+        0.004325556127723337
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.1012860444582562e-06,
+      "endpoint_error_deg": 0.00012743840826718388,
+      "converged_samples": 12,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 214.947139,
+        "translation_m": 1.9025104115678462e-05,
+        "rotation_deg": 0.004549231378106951,
+        "joint_change_rad": 7.52609324056186e-05
+      },
+      "workflow": {
+        "phase": "RELEASING",
+        "release_reference": {
+          "episode": "episode_000000",
+          "frame": 65,
+          "pose": [
+            0.6848583817481995,
+            -0.15737058222293854,
+            1.0582081079483032,
+            0.6781594752852897,
+            -0.025770269332748803,
+            0.7344496249705866,
+            -0.004400872625142878
+          ],
+          "return_pose": [
+            0.45027613639831543,
+            -0.12916560471057892,
+            1.0390125513076782,
+            0.5239154229751483,
+            -0.005715477887071908,
+            0.851386389291953,
+            0.02492346303596083
+          ],
+          "return_frame": 97,
+          "return_gripper": -0.7835782777777779
+        }
+      }
+    },
+    {
+      "sequence": 10,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 0.8,
+        "nominal_duration_s": 0.8,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.05387206520704912,
+        "acceleration_fraction": 0.10153350464082167,
+        "configured_dynamics_fraction": 0.3,
+        "execution_phase": "RELEASING",
+        "near_release_dynamics": true,
+        "gripper_velocity_fraction": 0.15151328701655076,
+        "gripper_acceleration_fraction": 0.3030265740331013,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.7256716680723359,
+        -0.20184459638275662,
+        1.0170689607227403,
+        0.6651357793123506,
+        0.030190209275543046,
+        0.7461038929085261,
+        -0.0034535965591860765
+      ],
+      "planning_ms": 111.36216500017326,
+      "planner_phases_ms": {
+        "runtime_load": 3.3501860016258433,
+        "ik": 6.926105999809806,
+        "collision_model_copy": 0.16761700135248248,
+        "collision_proof": 54.23968400100421,
+        "replay_total": 74.43845799934934
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 428.05128,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.7256728340841413,
+        -0.2018443146529849,
+        1.0170705441206516,
+        0.6651349074103441,
+        0.030190218403915985,
+        0.7461046718135027,
+        -0.003453165941874602
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 1.9864803396932824e-06,
+      "endpoint_error_deg": 0.0001427717858442003,
+      "converged_samples": 12,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 202.04232,
+        "translation_m": 3.497066505592536e-05,
+        "rotation_deg": 0.005915706807937245,
+        "joint_change_rad": 8.628641931857084e-05
+      },
+      "workflow": {
+        "phase": "RETURNING",
+        "release_reference": {
+          "episode": "episode_000000",
+          "frame": 65,
+          "pose": [
+            0.6848583817481995,
+            -0.15737058222293854,
+            1.0582081079483032,
+            0.6781594752852897,
+            -0.025770269332748803,
+            0.7344496249705866,
+            -0.004400872625142878
+          ],
+          "return_pose": [
+            0.45027613639831543,
+            -0.12916560471057892,
+            1.0390125513076782,
+            0.5239154229751483,
+            -0.005715477887071908,
+            0.851386389291953,
+            0.02492346303596083
+          ],
+          "return_frame": 97,
+          "return_gripper": -0.7835782777777779
+        }
+      }
+    },
+    {
+      "sequence": 11,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 1.6,
+        "nominal_duration_s": 1.6,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.0864085385788389,
+        "acceleration_fraction": 0.20257790165227552,
+        "configured_dynamics_fraction": 0.3,
+        "execution_phase": "RETURNING",
+        "near_release_dynamics": true,
+        "gripper_velocity_fraction": 0.0,
+        "gripper_acceleration_fraction": 0.0,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.6388761250325591,
+        -0.21097229350724528,
+        1.0367569093590325,
+        0.6480600842526941,
+        0.04588010176335324,
+        0.7602038714140682,
+        -0.001793696640573387
+      ],
+      "planning_ms": 197.16958000026352,
+      "planner_phases_ms": {
+        "runtime_load": 4.289081000024453,
+        "ik": 11.163954999574344,
+        "collision_model_copy": 0.17127099999925122,
+        "collision_proof": 95.38624000015261,
+        "replay_total": 116.30663699907018
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 512.91286,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.6388399376155421,
+        -0.21097194024307292,
+        1.036804642772082,
+        0.6480197085947734,
+        0.045880397697817904,
+        0.7602382736158723,
+        -0.0017926821785168938
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 5.990102392522916e-05,
+      "endpoint_error_deg": 0.00607964294438206,
+      "converged_samples": 16,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 205.194813,
+        "translation_m": 0.0001427072314388131,
+        "rotation_deg": 0.009249915422442719,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "RETURNING",
+        "release_reference": {
+          "episode": "episode_000000",
+          "frame": 65,
+          "pose": [
+            0.6848583817481995,
+            -0.15737058222293854,
+            1.0582081079483032,
+            0.6781594752852897,
+            -0.025770269332748803,
+            0.7344496249705866,
+            -0.004400872625142878
+          ],
+          "return_pose": [
+            0.45027613639831543,
+            -0.12916560471057892,
+            1.0390125513076782,
+            0.5239154229751483,
+            -0.005715477887071908,
+            0.851386389291953,
+            0.02492346303596083
+          ],
+          "return_frame": 97,
+          "return_gripper": -0.7835782777777779
+        }
+      }
+    },
+    {
+      "sequence": 12,
+      "execution_horizon_actions": 4,
+      "requested_horizon_actions": 4,
+      "rotation_prefix_reobserve": false,
+      "boundary": null,
+      "predicted_station_distance_m": null,
+      "model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "partial_model_target": null,
+      "fully_reached_model_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "discarded_indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "timing": {
+        "duration_s": 1.2000000000000002,
+        "nominal_duration_s": 1.2000000000000002,
+        "timing_mode": "training_rate_with_physical_limits",
+        "stretched_for_physical_limits": false,
+        "velocity_fraction": 0.11949785572345115,
+        "acceleration_fraction": 0.2987446393086278,
+        "configured_dynamics_fraction": 0.3,
+        "execution_phase": "RETURNING",
+        "near_release_dynamics": true,
+        "gripper_velocity_fraction": 0.0,
+        "gripper_acceleration_fraction": 0.0,
+        "gripper_stretched_for_physical_limits": false
+      },
+      "target_pose": [
+        0.5377851016515868,
+        -0.22413170557961956,
+        1.0945599451567312,
+        0.6247558129396493,
+        0.05227676122943762,
+        0.7790480148446788,
+        0.005612931501758674
+      ],
+      "planning_ms": 116.79902500145545,
+      "planner_phases_ms": {
+        "runtime_load": 3.858038000544184,
+        "ik": 8.728316000997438,
+        "collision_model_copy": 0.1740789994073566,
+        "collision_proof": 57.62425499960955,
+        "replay_total": 77.68733600096311
+      },
+      "planner_runtime_cache_hit": true,
+      "prediction_age_ms": 416.04668,
+      "status": "COMPLETED",
+      "final_pose": [
+        0.5376940356943583,
+        -0.22413154616451608,
+        1.0946021365403071,
+        0.6247158428944658,
+        0.05227653192397562,
+        0.7790800698630342,
+        0.005614676203330567
+      ],
+      "endpoint_verified": true,
+      "endpoint_error_m": 0.00010036506776352403,
+      "endpoint_error_deg": 0.005874675941648919,
+      "converged_samples": 14,
+      "settling": {
+        "stable": true,
+        "samples": 9,
+        "duration_ms": 201.269543,
+        "translation_m": 9.49791845840852e-05,
+        "rotation_deg": 0.0065655210737526615,
+        "joint_change_rad": 9.585863826411245e-05
+      },
+      "workflow": {
+        "phase": "RETURNING",
+        "release_reference": {
+          "episode": "episode_000000",
+          "frame": 65,
+          "pose": [
+            0.6848583817481995,
+            -0.15737058222293854,
+            1.0582081079483032,
+            0.6781594752852897,
+            -0.025770269332748803,
+            0.7344496249705866,
+            -0.004400872625142878
+          ],
+          "return_pose": [
+            0.45027613639831543,
+            -0.12916560471057892,
+            1.0390125513076782,
+            0.5239154229751483,
+            -0.005715477887071908,
+            0.851386389291953,
+            0.02492346303596083
+          ],
+          "return_frame": 97,
+          "return_gripper": -0.7835782777777779
+        }
+      }
+    },
+    {
+      "sequence": 13,
+      "status": "COMPLETED_MODEL_STATIONARY_NO_MOTION",
+      "model_stationary_intent": {
+        "stationary": true,
+        "executable_actions": 4,
+        "endpoint_distance_m": 0.012165155282259008,
+        "endpoint_limit_m": 0.015,
+        "endpoint_rotation_deg": 0.6534413566716999,
+        "max_gripper_change": 0.0014217484482658138
+      },
+      "workflow": {
+        "phase": "RETURNING",
+        "release_reference": {
+          "episode": "episode_000000",
+          "frame": 65,
+          "pose": [
+            0.6848583817481995,
+            -0.15737058222293854,
+            1.0582081079483032,
+            0.6781594752852897,
+            -0.025770269332748803,
+            0.7344496249705866,
+            -0.004400872625142878
+          ],
+          "return_pose": [
+            0.45027613639831543,
+            -0.12916560471057892,
+            1.0390125513076782,
+            0.5239154229751483,
+            -0.005715477887071908,
+            0.851386389291953,
+            0.02492346303596083
+          ],
+          "return_frame": 97,
+          "return_gripper": -0.7835782777777779
+        }
+      }
+    }
+  ],
+  "execution_strategy": "strict_fresh",
+  "gripper_commands_attempted": 13,
+  "coupled_samples_completed": 116,
+  "workflow": {
+    "phase": "RETURNING",
+    "release_reference": {
+      "episode": "episode_000000",
+      "frame": 65,
+      "pose": [
+        0.6848583817481995,
+        -0.15737058222293854,
+        1.0582081079483032,
+        0.6781594752852897,
+        -0.025770269332748803,
+        0.7344496249705866,
+        -0.004400872625142878
+      ],
+      "return_pose": [
+        0.45027613639831543,
+        -0.12916560471057892,
+        1.0390125513076782,
+        0.5239154229751483,
+        -0.005715477887071908,
+        0.851386389291953,
+        0.02492346303596083
+      ],
+      "return_frame": 97,
+      "return_gripper": -0.7835782777777779
+    }
+  },
+  "completed_return_windows": 2,
+  "completion_reason": "model_stationary_after_verified_return",
+  "final_pose": [
+    0.5376939507943055,
+    -0.2241316555285833,
+    1.0946017691683991,
+    0.6247184260690154,
+    0.0522767313997264,
+    0.7790779790163574,
+    0.005615522754055314
+  ],
+  "final_feedback_timestamp_ns": 1793793639990340993,
+  "station_match": {
+    "matched": false,
+    "supporting_episodes": [],
+    "nearest_episode": "episode_000022",
+    "distance_m": 0.1485315856355745,
+    "angle_deg": 7.896630699691067,
+    "reference_kind": "multi_episode_pre_release",
+    "inside_workspace": true
+  }
+}

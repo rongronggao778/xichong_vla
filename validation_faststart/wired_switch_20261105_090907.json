@@ -1,0 +1,48 @@
+{
+  "robot_ssh": "agi@10.42.1.101",
+  "mqtt_broker": "10.42.1.101",
+  "route": "10.42.1.101 dev eno1 src 10.42.1.102 uid 1000 \n    cache",
+  "configured_ssh_verified": true,
+  "mqtt_tcp_reachable": true,
+  "worker_check_only": "PASS",
+  "inference_dry_runs": [
+    "H4_x2",
+    "H8_x2",
+    "H16",
+    "supervised coupled-workflow"
+  ],
+  "worker_started": false,
+  "robot_commands_sent": 0,
+  "backup": "/home/minth/xichong_agi1_model_1030_faststart_test/backups/before_wired_20261105_090907",
+  "files": {
+    "config.json": {
+      "before_sha256": "68e11c6687b10f2586700065cc8157dd4c1f25a44819721c1a06e006026b194f",
+      "after_sha256": "9a2a0d4d50b02072409f1bd2b2376f5c7cd6e7e0fea856895bfcc975b58ebe50"
+    },
+    "agi1_xichong_mqtt_worker.py": {
+      "before_sha256": "cc322aa112756d59e3c59b7ac663f744741ace04e43ff8d304b6e7412a5b76dd",
+      "after_sha256": "8243ca8f76d792b22e4eab6545282b4d88ee41f3271ba3a287186c7008bf95bf"
+    },
+    "run_agi1_xichong_mqtt_worker.sh": {
+      "before_sha256": "4a73697bd6696df01378a272381ead8322bc56fb198e410fddb441d16e141b21",
+      "after_sha256": "e29eb772e08f7018cba3c89b7ae7afbcb2f1022ac2eec46cad6926541d04befa"
+    },
+    "run_agi1_inference.py": {
+      "before_sha256": "df5a85df36da41092782dce0e212dea07ad66352dfe5c6134d1b6ed2456b278d",
+      "after_sha256": "30035fb25108564465ade006998b34dad0f55a9f0595d79b31764c758f600a6d"
+    },
+    "run_agi1_inference_h4x2.py": {
+      "before_sha256": "2403e01874da320179bda0a2735ad82c06042df9e8e96941baea340dff192656",
+      "after_sha256": "9d6fea7dbaeda0074b2cf30e4982b399079f575b41fd8536b9615f3f83de3e87"
+    },
+    "run_agi1_inference_h8x2.py": {
+      "before_sha256": "8244e7fd0adedff0296ecb937094564d160c0c82fab2b8b8e69c04912aef53c1",
+      "after_sha256": "f1d642ab346e4788ba896d29ffed666625ca21524132e7682f680e5c3c73cdd0"
+    },
+    "runtime/agibot/robot/run_agi2_inference.py": {
+      "before_sha256": "cd22e30a22d95a4cda4ac38bd0412cdec6fa440df6daa673400c173c01d0d508",
+      "after_sha256": "e61c09d2ff9714a4bd21d9549c88124989e1b0fa491f6bc2a8398fc5a6acbb18"
+    }
+  },
+  "original_corresponding_files_unchanged": true
+}

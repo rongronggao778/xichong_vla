@@ -1,0 +1,19 @@
+{
+  "task_id": "dagger-agi1-20261201-200140-92d2d94f",
+  "status": "FAILED",
+  "manual_restart_required": true,
+  "detail": {
+    "elapsed_s": 27.825,
+    "queue_and_dispatch_s": 0.088,
+    "prepare_s": 13.924,
+    "start_preflight_s": 0.853,
+    "model_warmup_s": 0.253,
+    "error": "AGI1 inference exited with code 2: RuntimeError: session interrupted or deadline reached",
+    "log": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/mqtt_tasks/dagger-agi1-20261201-200140-92d2d94f.log",
+    "inference_status": "FAILED_CONTINUOUS",
+    "inference_error": "RuntimeError: session interrupted or deadline reached",
+    "failure_phase": "READY",
+    "completed_windows": 2,
+    "robot_side_cleanup_complete": true
+  }
+}

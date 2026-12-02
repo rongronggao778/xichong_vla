@@ -1,0 +1,15 @@
+[PREPARE] MQTT worker defers the fresh controller check until START; executor and policy client remain prewarmed.
+AGI1：连续机械臂/右夹爪联合推理，实际松爪后继续返回，终点反馈确认后完成。
+Ctrl+C 通过独立通道请求停止。夹爪动作仍需通过模型及到位检查。
+日志：/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261201_172549_412656
+推理已启动；按 Ctrl+C 停止。网络异常时请使用现场急停。
+Traceback (most recent call last):
+  File "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/scripts/run_agi2_groot.py", line 984, in <module>
+    main()
+  File "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/scripts/run_agi2_groot.py", line 392, in main
+    config = load_config(args.config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/scripts/run_agi2_groot.py", line 213, in load_config
+    raise ValueError(
+ValueError: robot_deploy_root must be an isolated directory under /home/agi/vla_ct/bridges/ or /data/wxf/vla_runtime/model_1030/bridges/
+推理异常退出；未报告碰撞，停止通道已解除监控，未请求软停止。

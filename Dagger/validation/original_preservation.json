@@ -1,0 +1,36 @@
+{
+  "status": "PASS_ORIGINAL_PROGRAMS_AND_POSES_UNCHANGED",
+  "checked_original_files": 206,
+  "changed": [],
+  "configuration_changes_observed_during_audit": [
+    {
+      "path": "config.json",
+      "before": {
+        "sha256": "84a8e4acd49f89781a6475730120d1a33badfea0bd46eff518b92ed281fa2a42",
+        "symlink": null,
+        "size": 674
+      },
+      "after": {
+        "sha256": "adad81b6ffe32819678cb21a9512baea5418a051e8505c12ff7ee9544409e854",
+        "symlink": null,
+        "size": 705
+      }
+    },
+    {
+      "path": "runtime/agibot/deploy/agi2_groot_n17/config.json",
+      "before": {
+        "sha256": "84a8e4acd49f89781a6475730120d1a33badfea0bd46eff518b92ed281fa2a42",
+        "symlink": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/config.json",
+        "size": 674
+      },
+      "after": {
+        "sha256": "adad81b6ffe32819678cb21a9512baea5418a051e8505c12ff7ee9544409e854",
+        "symlink": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/config.json",
+        "size": 705
+      }
+    }
+  ],
+  "configuration_note": "Parent config was observed restored to the old model at 09:06:26 before new-tree installation; this task writes only the independent new-tree config.",
+  "new_directory": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/model_1017",
+  "shared_initial_pose": "/home/huang/grr/Isaac-GR00T/agibot/robot/xichong_agi1/reference_poses/xichong_agi1_initial_pose.json"
+}

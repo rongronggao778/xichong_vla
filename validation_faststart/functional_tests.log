@@ -1,0 +1,36 @@
+Modules: test_autonomous_inference_1017, test_checkpoint_runtime_1017, test_collision_reader, test_data_runtime_1030, test_execution_tracking, test_executor_stream_1017, test_faststart_planner_offline, test_faststart_preflight, test_faststart_worker_offline, test_gripper_execution_feedback_1017, test_h16, test_h4x2, test_h8x2, test_model_1030, test_model_gripper_adjustment_1017, test_model_identity_1017, test_operator_placement_gate_1017, test_operator_stop, test_persistent_executor_1017, test_policy_warmup_1017, test_prediction_freshness_1017, test_read_only_age_probe_1017, test_return_prediction_recovery_1017, test_scene_reobservation, test_single_step_reference, test_submit_latency_1017, test_terminal_completion_recovery_1017, test_transport_latency_1017, test_worker_cleanup_1030, test_worker_lock_1017, test_worker_startup_cleanup_1030, test_xichong_model_contract
+....................................................................................................................................................................{"sequence": 0, "status": "DISCARDED_OPERATOR_RELEASE_CONFIRMATION_REQUIRED", "model_indices": null}
+{"sequence": 1, "status": "COMPLETED", "model_indices": null}
+..........................................................{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+..{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+.............{"schema":"xichong_read_only_age_probe_v1","status":"RECORDED_NO_EXECUTION","robot_id":"G2A0104C300331","sensor_clock_domain":"linux_phc:/dev/ptp_xgi0","motor_commands_sent":0,"control_api_exposed":false,"receiver_age_ms":100.0,"receiver_ptp_ns":1100000000,"payload_bytes":451,"payload_sha256":"6957c12a2dcdb233019333b704a8d06041bd3bb356b4bb97e29bf04a971f9914","receiver_wait_for_first_byte_ms":0.003473,"receiver_frame_receive_ms":0.000768,"receiver_parse_validate_ms":0.018666}
+{"schema":"xichong_read_only_age_probe_v1","status":"RECORDED_NO_EXECUTION","robot_id":"G2A0104C300331","sensor_clock_domain":"linux_phc:/dev/ptp_xgi0","motor_commands_sent":0,"control_api_exposed":false,"receiver_age_ms":100.0,"receiver_ptp_ns":1100000000,"payload_bytes":451,"payload_sha256":"6957c12a2dcdb233019333b704a8d06041bd3bb356b4bb97e29bf04a971f9914","receiver_wait_for_first_byte_ms":0.018501,"receiver_frame_receive_ms":0.000422,"receiver_parse_validate_ms":0.010764}
+.....{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+.{"sequence": 0, "status": "REJECTED_NO_MOTION", "model_indices": null}
+{"sequence": 1, "status": "REJECTED_NO_MOTION", "model_indices": null}
+{"sequence": 2, "status": "REJECTED_NO_MOTION", "model_indices": null}
+{"sequence": 3, "status": "REJECTED_NO_MOTION", "model_indices": null}
+{"sequence": 4, "status": "COMPLETED", "model_indices": null}
+....................{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+.{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+..{"sequence": 0, "status": "REJECTED_NO_MOTION", "model_indices": null}
+{"sequence": 1, "status": "COMPLETED", "model_indices": null}
+.....{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+..{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+..{"sequence": 0, "status": "REJECTED_NO_MOTION", "model_indices": null}
+.{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+.{"sequence": 0, "status": "COMPLETED", "model_indices": null}
+...................新版 Worker 及残留模型服务清理完成，模型端口已释放。
+...PID 1234: SIGINT
+....PID 1234: SIGINT
+PID 1234: SIGTERM
+PID 1234: SIGKILL
+....PID 436503: SIGINT
+PID 436503: SIGTERM
+PID 436503: SIGKILL
+..PID 1234: SIGTERM
+..........................
+----------------------------------------------------------------------
+Ran 335 tests in 4.739s
+
+OK

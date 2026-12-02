@@ -1,0 +1,19 @@
+{
+  "task_id": "dagger-agi1-20261201-193920",
+  "status": "FAILED",
+  "manual_restart_required": true,
+  "detail": {
+    "elapsed_s": 55.255,
+    "queue_and_dispatch_s": 0.089,
+    "prepare_s": 13.403,
+    "start_preflight_s": 0.022,
+    "model_warmup_s": 0.251,
+    "error": "AGI1 inference exited with code 2: RuntimeError: GDK sender rejected or result unknown: ValueError: request-to-send budget exceeded",
+    "log": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/mqtt_tasks/dagger-agi1-20261201-193920.log",
+    "inference_status": "FAILED_CONTINUOUS",
+    "inference_error": "RuntimeError: GDK sender rejected or result unknown: ValueError: request-to-send budget exceeded",
+    "failure_phase": "EXECUTING",
+    "completed_windows": 14,
+    "robot_side_cleanup_complete": true
+  }
+}

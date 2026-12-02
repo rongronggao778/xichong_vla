@@ -1,0 +1,38 @@
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/app/runtime/agibot/robot/inference_runs/20261110_112158_513197",
+  "errors": [
+    "RuntimeError: resident executor START health check failed: {'ready': False, 'sequence': 0, 'backend': 'groot_continuous_hold_v1', 'robot_id': 'G2A0104C300331', 'execution_enabled': True, 'status': 'BLOCKED_NO_MOTION', 'runtime_variant': 'faststart_20261104', 'controller_preflight_passed': True, 'controller_check_s': 0.003071790999968016, 'controller_connection_reused': True, 'result': {'status': 'BLOCKED_NO_MOTION', 'task_completed': False, 'motion_calls_attempted': 0, 'completed_windows': 0, 'planned_windows': 0, 'gripper_commands': 0, 'receipts': [], 'execution_strategy': 'strict_fresh', 'error': 'ValueError: fresh coupled workflow must start holding the workpiece', 'failure_phase': 'ARMING', 'failure_sequence': 0, 'last_feedback': {'pose': [0.5039214614995635, -0.17590012084679602, 1.0508876285005566, 0.5455797189239747, 0.013512966752876325, 0.8378006644336231, 0.015818239565520063], 'timestamp_ns': 1794280932186085837, 'joints': {'idx01_body_joint1': -0.6971537303152995, 'idx02_body_joint2': 1.5698643509483565, 'idx03_body_joint3': -0.8707964365350049, 'idx04_body_joint4': 0.0, 'idx05_body_joint5': 0.0, 'idx11_head_joint1': 0.0, 'idx12_head_joint2': 0.0, 'idx13_head_joint3': 0.0, 'idx21_arm_l_joint1': 2.023019455701873, 'idx22_arm_l_joint2': -1.2811012586835486, 'idx23_arm_l_joint3': -1.2046856861556945, 'idx24_arm_l_joint4': -1.9520603007734276, 'idx25_arm_l_joint5': -0.03289549894271326, 'idx26_arm_l_joint6': -0.33153902800122553, 'idx27_arm_l_joint7': -0.09199019132002272, 'idx61_arm_r_joint1': -1.2553132040580388, 'idx62_arm_r_joint2': -1.3933540978416339, 'idx63_arm_r_joint3': 1.1390739722748522, 'idx64_arm_r_joint4': -2.2428647086368483, 'idx65_arm_r_joint5': 0.09173181143106324, 'idx66_arm_r_joint6': 0.5195796660392058, 'idx67_arm_r_joint7': -0.48925478333869155}, 'ends': {'left_end_state': {'controlled': True, 'type': 1, 'names': ['idx31_gripper_l_inner_joint1'], 'end_states': [{'id': 0, 'enable': True, 'position': -0.0, 'velocity': 0.0, 'effort': 1.0588235294117647, 'current': 0.0, 'voltage': 0.0, 'temperature': 0.0, 'status': 0, 'err_code': 0}]}, 'right_end_state': {'controlled': True, 'type': 1, 'names': ['idx71_gripper_r_inner_joint1'], 'end_states': [{'id': 0, 'enable': True, 'position': -0.1150025, 'velocity': 0.0, 'effort': 22.470588235294116, 'current': 0.0, 'voltage': 0.0, 'temperature': 0.0, 'status': 2, 'err_code': 0}]}}}, 'anchor_violation': None, 'controller_snapshot': None, 'monitor_timing': {'last_tick_ns': 293237842924, 'max_gap_ms': 1521.034549, 'phase': 'startup', 'feedback_duration_ms': 0.217463}, 'safe_stop_required': False, 'clean_no_motion_failure': False, 'non_collision_failure': False, 'motion_started': False, 'collision_failure': False, 'final_pose': [0.503921296109362, -0.17590011973754793, 1.0508877392217497, 0.5455796102683658, 0.013513120620501026, 0.8378007419482763, 0.015817750201336626], 'final_feedback_timestamp_ns': 1794280932416013597, 'station_match': {'matched': False, 'supporting_episodes': [], 'nearest_episode': 'episode_000037', 'distance_m': 0.1711723628481831, 'angle_deg': 11.728346711985095, 'reference_kind': 'multi_episode_pre_release', 'inside_workspace': True}}, 'profile': {'execution_strategy': 'strict_fresh', 'coupled_workflow': True, 'unlimited_stationary_wait': False, 'task_kind': 'right_arm_place_and_hold', 'max_duration_s': 10.0, 'scene_change_policy': 'block', 'head_scene_fraction_limit': 0.015, 'native_collision_detection_enabled': False, 'max_observation_age_ms': 750, 'release_position_gate': 'model_output'}}"
+  ],
+  "cleanup_errors": [],
+  "execution_scope": "receding_horizon_station_hold",
+  "task_completed": false,
+  "task_completion_reason": "This entry point has no station-arrival completion check.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "status": "BLOCKED_NO_MOTION",
+  "motion_calls_attempted": 0,
+  "completed_windows": 0,
+  "robot_error": "ValueError: fresh coupled workflow must start holding the workpiece",
+  "failure_phase": "ARMING",
+  "remote_run": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/20261110_112159_e70d5c71"
+}

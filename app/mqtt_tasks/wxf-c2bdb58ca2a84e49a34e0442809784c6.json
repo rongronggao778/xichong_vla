@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-c2bdb58ca2a84e49a34e0442809784c6",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 47.876,
+  "queue_and_dispatch_s": 0.083,
+  "prepare_s": 12.214,
+  "start_preflight_s": 0.013,
+  "model_warmup_s": 0.256,
+  "error": "AGI1 inference exited with code 2: RuntimeError: cannot continue: ValueError: workspace_limit",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/mqtt_tasks/wxf-c2bdb58ca2a84e49a34e0442809784c6.log",
+  "inference_status": "FAILED_CONTINUOUS",
+  "inference_error": "RuntimeError: cannot continue: ValueError: workspace_limit",
+  "failure_phase": "PENDING",
+  "completed_windows": 17,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "faststart_20261104",
+  "preparation_timing_s": {
+    "observation_bridge": 3.31,
+    "executor_and_client": 8.821
+  }
+}

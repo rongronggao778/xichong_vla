@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-50b7dac5fb63451ea2fc8c0a9290438a",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 30.365,
+  "queue_and_dispatch_s": 0.083,
+  "prepare_s": 12.143,
+  "start_preflight_s": 0.016,
+  "model_warmup_s": 0.258,
+  "error": "AGI1 inference exited with code 2: RuntimeError: PTP clock jumped relative to monotonic clock",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/mqtt_tasks/wxf-50b7dac5fb63451ea2fc8c0a9290438a.log",
+  "inference_status": "FAILED_CONTINUOUS",
+  "inference_error": "RuntimeError: PTP clock jumped relative to monotonic clock",
+  "failure_phase": "READY",
+  "completed_windows": 6,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "dagger_agi1_20261201",
+  "preparation_timing_s": {
+    "observation_bridge": 3.287,
+    "executor_and_client": 8.773
+  }
+}

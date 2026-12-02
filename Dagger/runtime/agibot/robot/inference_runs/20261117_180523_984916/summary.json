@@ -1,0 +1,38 @@
+{
+  "mode": "continuous",
+  "output": "/home/minth/xichong_agi1_model_1030_faststart_test/Dagger/runtime/agibot/robot/inference_runs/20261117_180523_984916",
+  "errors": [],
+  "cleanup_errors": [],
+  "execution_scope": "placement_release_return",
+  "task_completed": false,
+  "task_completion_reason": "Full placement/release/return not completed.",
+  "checkpoint": {
+    "model_path": "/home/minth/xichong_agi1_model_1030_local/models/model_1030",
+    "model_version": "1030",
+    "use_relative_action": false,
+    "use_percentiles": false,
+    "shortest_image_edge": 480,
+    "crop_fraction": 1.0,
+    "policy_output": "physical_next_delta_xyz_rotvec",
+    "state_format": "dual_arm_xyz_quaternion_xyzw",
+    "state_dimensions": 16,
+    "action_dimensions": 14,
+    "cameras": [
+      "head_color",
+      "hand_left",
+      "hand_right"
+    ],
+    "delta_rotation_frame": "base_link_left_multiply",
+    "training_hz": 10.0,
+    "execution_arm": "right",
+    "left_arm": "observation_only"
+  },
+  "client_error": "RuntimeError: window not accepted: {'status': 'ERROR', 'error': 'executor is not ready'}",
+  "status": "FAILED_CONTINUOUS",
+  "motion_calls_attempted": 0,
+  "client_exit_code": 1,
+  "completed_windows": 0,
+  "robot_error": "RuntimeError: independent watchdog ended",
+  "failure_phase": "READY",
+  "remote_run": "/data/wxf/vla_runtime/model_1030_faststart/bridges/groot_n17_xichong_agi1/runs/20261117_180525_86153873"
+}

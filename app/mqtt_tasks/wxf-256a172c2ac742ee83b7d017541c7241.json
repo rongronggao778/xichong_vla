@@ -1,0 +1,24 @@
+{
+  "task_id": "wxf-256a172c2ac742ee83b7d017541c7241",
+  "status": "FAILED",
+  "robot": "AGI1",
+  "robot_id": "G2A0104C300331",
+  "inference_profile": "H4_x2",
+  "elapsed_s": 45.873,
+  "queue_and_dispatch_s": 0.089,
+  "prepare_s": 12.714,
+  "start_preflight_s": 0.017,
+  "model_warmup_s": 0.245,
+  "error": "AGI1 inference exited with code 2: RuntimeError: cannot continue: RuntimeError: IK did not converge at waypoint 1: 0.007841m/0.023426rad",
+  "log": "/home/minth/xichong_agi1_model_1030_faststart_test/app/mqtt_tasks/wxf-256a172c2ac742ee83b7d017541c7241.log",
+  "inference_status": "FAILED_CONTINUOUS",
+  "inference_error": "RuntimeError: cannot continue: RuntimeError: IK did not converge at waypoint 1: 0.007841m/0.023426rad",
+  "failure_phase": "PENDING",
+  "completed_windows": 14,
+  "robot_side_cleanup_complete": true,
+  "runtime_variant": "faststart_20261104",
+  "preparation_timing_s": {
+    "observation_bridge": 3.499,
+    "executor_and_client": 9.126
+  }
+}
